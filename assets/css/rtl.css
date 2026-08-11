@@ -1,0 +1,70 @@
+/* RTL Layout Adjustments */
+[dir="rtl"] {
+  text-align: right;
+}
+
+/* Flip icons that represent direction */
+[dir="rtl"] i.bi-arrow-right,
+[dir="rtl"] i.bi-chevron-right,
+[dir="rtl"] i.bi-arrow-left-right {
+  transform: scaleX(-1);
+  display: inline-block;
+}
+
+[dir="rtl"] .sidebar-item a i {
+  margin-inline-end: 1rem;
+  margin-inline-start: 0;
+}
+
+[dir="rtl"] .sidebar-item a:hover i {
+  transform: translateX(-2px);
+}
+
+[dir="rtl"] .navbar-premium .nav-link::after {
+  left: auto;
+  right: 1rem;
+}
+
+[dir="rtl"] .event-card:hover {
+  transform: translateX(-4px);
+}
+
+[dir="rtl"] .event-date-box {
+  border-inline-end: none;
+  border-inline-start: 3px solid var(--accent-color);
+}
+
+[dir="rtl"] .testimonial-quote-icon {
+  left: auto;
+  right: 2rem;
+}
+
+/* Breadcrumb item slash spacer adjustment */
+[dir="rtl"] .breadcrumb-premium li::after {
+  content: '/';
+  margin-left: 0;
+  margin-right: 0.5rem;
+}
+
+/* Timeline direction shift */
+[dir="rtl"] .timeline-step {
+  text-align: right;
+}
+
+/* Mobile responsive sidebar for Dashboard in RTL */
+@media (max-width: 1024px) {
+  [dir="rtl"] .dashboard-sidebar {
+    transform: translateX(100%);
+    right: 0;
+    left: auto;
+  }
+  
+  [dir="rtl"] .dashboard-sidebar.active {
+    transform: translateX(0);
+  }
+  
+  [dir="rtl"] .dashboard-toggle-btn {
+    left: auto;
+    right: 1.5rem;
+  }
+}

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl navbar-premium fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="burger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Home <i class="bi bi-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-premium" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-item" href="index.html">Classic Home</a></li>
+              <li><a class="dropdown-item" href="home2.html">Interactive Home</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Academy</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link active" href="coaches.html">Coaches</a></li>
+          <li class="nav-item"><a class="nav-link" href="academy.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="matches.html">Matches</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            <i class="bi bi-moon-stars-fill"></i>
+          </a>
+          <a href="#" id="lang-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            RTL
+          </a>
+          <a href="login.html" class="btn btn-premium-outline btn-premium-sm text-uppercase">Login</a>
+          <a href="dashboard.html" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header-premium">
+    <div class="page-header-bg"></div>
+    <div class="container page-header-content">
+      <h1 class="page-header-title" id="page-title">Coach Profile</h1>
+      <ul class="breadcrumb-premium">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="coaches.html">Coaches</a></li>
+        <li id="breadcrumb-current">Profile</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Coach Details Content -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Photo and career stats -->
+        <div class="col-lg-4 reveal">
+          <div class="card bg-secondary border-color overflow-hidden mb-4">
+            
+            <div class="p-4 text-light">
+              <span class="text-accent text-uppercase fw-bold" style="font-size:0.75rem" id="coach-role-tag">Specialization</span>
+              <h2 class="h3 text-uppercase text-light mt-1 mb-3" id="coach-name">Coach Name</h2>
+              
+              <div class="border-top border-secondary pt-3 mt-3">
+                <div class="d-flex justify-content-between mb-2">
+                  <span class="text-muted" style="font-size:0.85rem">Experience</span>
+                  <span class="fw-bold" id="coach-exp-lbl">12+ Years</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                  <span class="text-muted" style="font-size:0.85rem">Certification</span>
+                  <span class="fw-bold text-accent" id="coach-cert-lbl">Level 3</span>
+                </div>
+                <div class="d-flex justify-content-between">
+                  <span class="text-muted" style="font-size:0.85rem">Matches Played</span>
+                  <span class="fw-bold" id="coach-matches-lbl">120+ First Class</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <a href="contact.html" class="btn btn-premium btn-premium-primary w-100 text-center text-uppercase">Enquire About Sessions</a>
+        </div>
+
+        <!-- Bio, focus and active batches -->
+        <div class="col-lg-8 reveal">
+          <h3 class="text-uppercase mb-4">Biography</h3>
+          <div class="text-secondary mb-5" id="coach-bio-body">
+            Biography paragraphs.
+          </div>
+
+          <h3 class="text-uppercase mb-4">Coaching Specialties</h3>
+          <div class="row g-4 mb-5" id="coach-specialties-grid">
+            <!-- Dynamic specialties -->
+          </div>
+
+          <h3 class="text-uppercase mb-4">Assigned Academy Batches</h3>
+          <div class="table-responsive border border-color rounded">
+            <table class="table table-striped align-middle mb-0">
+              <thead class="table-dark">
+                <tr>
+                  <th scope="col" class="py-3 px-4">Batch Name</th>
+                  <th scope="col" class="py-3">Training Days</th>
+                  <th scope="col" class="py-3">Timings</th>
+                </tr>
+              </thead>
+              <tbody id="coach-batches-table">
+                <!-- Dynamic rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo">
+            <i class="bi bi-trophy-fill text-accent"></i> ELITE
+          </div>
+          <p class="footer-desc">
+            A premium sports training academy built to identify talents, refine batting and bowling physics, improve cardiovascular fitness, and foster professional game-play.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Academy</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="academy.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Book a Trial</a></li>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="matches.html">Matches & Selections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="coming-soon.html">FAQ Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="footer-desc mb-3" style="font-size:0.8rem">Subscribe to receive selections trials details, tournament logs, and training tips.</p>
+          <form class="needs-validation-premium" novalidate>
+            <div class="d-flex gap-2">
+              <input type="email" class="form-control-premium flex-grow-1" placeholder="Your Email" required style="font-size:0.8rem">
+              <button type="submit" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase px-3">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-between d-md-flex justify-content-between align-items-center">
+        <p class="mb-0">© 2026 Elite Cricket Academy. All Rights Reserved.</p>
+        <p class="mb-0 mt-2 mt-md-0"><a href="coming-soon.html" class="text-muted">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top"><i class="bi bi-arrow-up-short" style="font-size:1.5rem"></i></button>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  
+  <script>
+    const COACHES_DETAILS_DB = {
+      rahul: {
+        name: "Rahul Sharma",
+        role: "Head Coach & Batting Expert",
+        specialization: "Batting Technique & Leadership",
+        experience: "12+ Years",
+        certification: "BCCI Level 3",
+        matches: "142 First-Class Matches",
+        photo: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop",
+        bio: "<p>Rahul Sharma is a former Ranji Trophy batsman who played over 140 first-class games, scoring 8,000+ runs with 22 centuries. After retiring, he transitioned into high-performance training, obtaining his BCCI Level 3 Coaching Certification.</p><p>Rahul specializes in batting stance audits, footwork corrections, and mental composure during high-pressure run-chases. He has successfully mentored several domestic club players into state U-19 and U-23 rosters.</p>",
+        specialties: [
+          { title: "Crease Balance", desc: "Correcting shoulder dip and head alignment for clean front foot cover drives." },
+          { title: "Defense Biomechanics", desc: "Building tight defensive postures to tackle swinging red-leather deliveries." },
+          { title: "Tactical Captaincy", desc: "Mentoring leadership skills, field setups, and tournament planning." }
+        ],
+        batches: [
+          { name: "Under-15 A (Advanced)", days: "Mon, Wed, Sat", timings: "05:00 PM — 06:30 PM" },
+          { name: "Under-19 Elite Performance", days: "Tue, Thu, Sun", timings: "06:30 PM — 08:30 PM" }
+        ]
+      },
+      arjun: {
+        name: "Arjun Kumar",
+        role: "Fast Bowling Specialist",
+        specialization: "Pace Dynamics & Wrist Release",
+        experience: "10+ Years",
+        certification: "ECB Level 2",
+        matches: "98 First-Class & List-A Games",
+        photo: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop",
+        bio: "<p>Arjun Kumar was a premier fast-medium bowler in domestic club leagues. After a 10-year playing career in which he took over 300 wickets, he completed his ECB Level 2 Coaching credential in England.</p><p>Arjun focuses on fast-bowling biomechanics, specifically focusing on landing impacts, seam alignment control, outswing/inswing wrist snaps, and injury prevention sprints.</p>",
+        specialties: [
+          { title: "Wrist Position", desc: "Perfecting seam release angles for maximum bounce and movement." },
+          { title: "Run-up Alignment", desc: "Rebuilding bowling strides to increase run-up speed and maintain control." },
+          { title: "Pace Variation", desc: "Training speed drops, slow bouncers, and yorker execution." }
+        ],
+        batches: [
+          { name: "Under-15 A (Advanced)", days: "Wed, Fri", timings: "05:00 PM — 06:30 PM" },
+          { name: "Under-21 Performance Squad", days: "Tue, Thu, Sat", timings: "06:30 PM — 08:30 PM" }
+        ]
+      },
+      vikram: {
+        name: "Vikram Patel",
+        role: "Strength & Conditioning Coach",
+        specialization: "Athletic Conditioning & Agility",
+        experience: "8+ Years",
+        certification: "CSCS Certified (USA)",
+        matches: "Athletic Performance Specialist",
+        photo: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop",
+        bio: "<p>Vikram Patel is a Certified Strength and Conditioning Specialist (CSCS) with over eight years of experience working with professional sports institutes. He has trained junior state cricket teams and league club rosters.</p><p>Vikram's programs focus on sprint speed bursts, core strength stability, core muscle recovery, and fielding reflexes (including diving slides and direct-hit throwing accuracy).</p>",
+        specialties: [
+          { title: "Agility & Speed", desc: "Shuttle runs, ladder drills, and quick footwork sprints to cover the boundary." },
+          { title: "Injury Prevention", desc: "Focusing on shoulder mobility, knee stability, and post-match recovery." },
+          { title: "Core Endurance", desc: "Weight-bearing exercises, plyometrics, and building stamina." }
+        ],
+        batches: [
+          { name: "Junior Cricket (6-10 Yrs)", days: "Tue, Thu, Sat", timings: "04:30 PM — 06:00 PM" },
+          { name: "Under-15 A (Advanced)", days: "Mon, Fri", timings: "05:00 PM — 06:30 PM" }
+        ]
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Parse query param
+      const urlParams = new URLSearchParams(window.location.search);
+      const coachKey = urlParams.get('coach') || 'rahul'; // default
+      const c = COACHES_DETAILS_DB[coachKey] || COACHES_DETAILS_DB.rahul;
+
+      // Inject Text & Metadata
+      document.getElementById('page-title').innerText = c.name;
+      document.getElementById('breadcrumb-current').innerText = c.name;
+      document.getElementById('coach-name').innerText = c.name;
+      document.getElementById('coach-role-tag').innerText = c.specialization;
+      document.getElementById('coach-exp-lbl').innerText = c.experience;
+      document.getElementById('coach-cert-lbl').innerText = c.certification;
+      document.getElementById('coach-matches-lbl').innerText = c.matches;
+      document.getElementById('coach-photo').src = c.photo;
+      document.getElementById('coach-photo').alt = c.name;
+      document.getElementById('coach-bio-body').innerHTML = c.bio;
+
+      // Specialties Grid
+      const specGrid = document.getElementById('coach-specialties-grid');
+      specGrid.innerHTML = '';
+      c.specialties.forEach(s => {
+        const col = document.createElement('div');
+        col.className = 'col-md-4';
+        col.innerHTML = `
+          <div class="card p-3 border-color h-100 bg-secondary-subtle">
+            <h4 class="h6 text-uppercase fw-bold text-accent mb-2">${s.title}</h4>
+            <p class="text-secondary mb-0" style="font-size:0.8rem">${s.desc}</p>
+          </div>`;
+        specGrid.appendChild(col);
+      });
+
+      // Batches Table
+      const batchesTable = document.getElementById('coach-batches-table');
+      batchesTable.innerHTML = '';
+      c.batches.forEach(b => {
+        const row = document.createElement('tr');
+        row.innerHTML = `
+          <td class="py-3 px-4 fw-bold text-primary">${b.name}</td>
+          <td class="py-3">${b.days}</td>
+          <td class="py-3 text-muted"><i class="bi bi-clock-fill text-accent"></i> ${b.timings}</td>
+        `;
+        batchesTable.appendChild(row);
+      });
+    });
+  </script>
+</body>
+</html>

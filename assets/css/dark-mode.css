@@ -1,0 +1,152 @@
+[data-theme="dark"] {
+  /* Dark Mode Color System */
+  --bg-primary: #0f1311;       /* Deep Charcoal with green hint */
+  --bg-secondary: #171d19;     /* Deep Charcoal Green */
+  --bg-tertiary: #1f2722;      /* Lighter charcoal green */
+  --bg-glass: rgba(23, 29, 25, 0.8);
+  --bg-card: #171d19;
+  
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+  
+  --border-color: #26312a;     /* Deep green-grey border */
+  --border-focus: var(--accent-color);
+  
+  /* Additional dark overrides */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+  --shadow-premium: 0 20px 25px -5px rgba(0, 0, 0, 0.6), 0 10px 10px -5px rgba(0, 0, 0, 0.5);
+}
+
+/* Specific Dark Mode overrides that variables alone don't handle */
+[data-theme="dark"] .text-muted {
+  color: #9ca3af !important; /* Lighter gray for better contrast */
+}
+
+[data-theme="dark"] .bg-secondary-subtle {
+  background-color: var(--bg-card) !important;
+}
+
+[data-theme="dark"] .bg-secondary {
+  background-color: var(--bg-secondary) !important;
+}
+
+[data-theme="dark"] .card {
+  background-color: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-secondary) !important;
+}
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3, [data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6,
+[data-theme="dark"] .h1, [data-theme="dark"] .h2, [data-theme="dark"] .h3, [data-theme="dark"] .h4, [data-theme="dark"] .h5, [data-theme="dark"] .h6 {
+  color: var(--text-primary) !important;
+}
+
+[data-theme="dark"] .navbar-premium {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .btn-premium-outline {
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .btn-premium-outline:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+[data-theme="dark"] .btn-premium-white {
+  color: #0f1311 !important; /* Ensure dark text on white button */
+}
+
+[data-theme="dark"] .btn-premium-white:hover {
+  color: var(--text-primary) !important; /* White text on hover */
+}
+
+[data-theme="dark"] .sidebar-item.active a {
+  background-color: rgba(16, 185, 129, 0.08);
+  color: var(--accent-color);
+  border-inline-start-color: var(--accent-color);
+}
+
+[data-theme="dark"] .sidebar-item a:hover {
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .achievement-strip {
+  background-color: #0f1311;
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .program-card:hover {
+  border-color: var(--accent-color);
+  box-shadow: 0 8px 30px rgba(16, 185, 129, 0.1);
+}
+
+[data-theme="dark"] .program-footer {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .methodology-step {
+  border-color: var(--border-color);
+  background-color: var(--bg-secondary);
+}
+
+[data-theme="dark"] .methodology-step:hover {
+  border-color: var(--accent-color);
+}
+
+[data-theme="dark"] .event-card {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .event-card:hover {
+  border-color: var(--accent-color);
+}
+
+[data-theme="dark"] .performance-badge-card {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .performance-badge-card:hover {
+  border-color: var(--accent-color);
+}
+
+[data-theme="dark"] .testimonial-card {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .testimonial-card:hover {
+  border-color: var(--accent-color);
+}
+
+[data-theme="dark"] .form-control-premium {
+  background-color: rgba(255, 255, 255, 0.02);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .form-control-premium:focus {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-color: var(--accent-color);
+}
+
+[data-theme="dark"] .table {
+  color: var(--text-secondary);
+}
+
+[data-theme="dark"] .table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-bg-type: rgba(255, 255, 255, 0.02);
+}
+
+[data-theme="dark"] .table th, [data-theme="dark"] .table td {
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .dashboard-sidebar {
+  border-inline-end: 1px solid var(--border-color);
+}

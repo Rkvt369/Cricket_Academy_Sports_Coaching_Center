@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl navbar-premium fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="burger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Home <i class="bi bi-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-premium" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-item" href="index.html">Classic Home</a></li>
+              <li><a class="dropdown-item" href="home2.html">Interactive Home</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">Academy</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="coaches.html">Coaches</a></li>
+          <li class="nav-item"><a class="nav-link" href="academy.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="matches.html">Matches</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            <i class="bi bi-moon-stars-fill"></i>
+          </a>
+          <a href="#" id="lang-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            RTL
+          </a>
+          <a href="login.html" class="btn btn-premium-outline btn-premium-sm text-uppercase">Login</a>
+          <a href="dashboard.html" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header-premium">
+    <div class="page-header-bg"></div>
+    <div class="container page-header-content">
+      <h1 class="page-header-title">The Academy</h1>
+      <ul class="breadcrumb-premium">
+        <li><a href="index.html">Home</a></li>
+        <li>About Us</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Mission & Vision Section -->
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal text-center text-lg-start">
+          <span class="section-subtitle mx-auto mx-lg-0">Since 2016</span>
+          <h2 class="section-title mb-4">Elite Cricket Training, Reimagined.</h2>
+          <p class="text-secondary mb-4">
+            Founded by a collective of professional cricketers and athletic performance trainers, Elite Cricket Academy was built on a simple premise: to deliver state-of-the-art sports coaching that helps young cricketers maximize their full potential.
+          </p>
+          <p class="text-secondary mb-4">
+            We are not just a netting ground. We operate as a high-performance system that combines technical biomechanics, tactical pitch awareness, fitness drills, and mental health conditioning.
+          </p>
+          
+          <div class="row g-4 mt-2">
+            <div class="col-sm-6">
+              <h4 class="h6 text-uppercase fw-bold text-primary mb-2"><i class="bi bi-shield-fill-check text-accent me-2"></i> Qualified Coaches</h4>
+              <p class="text-muted" style="font-size:0.85rem">Every coach is BCCI, ECB, or ICC Level-certified with first-class playing records.</p>
+            </div>
+            <div class="col-sm-6">
+              <h4 class="h6 text-uppercase fw-bold text-primary mb-2"><i class="bi bi-cpu-fill text-accent me-2"></i> Modern Technology</h4>
+              <p class="text-muted" style="font-size:0.85rem">We utilize video analysis, speed radars, and bowling machine grids to record metrics.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal text-center">
+          <img src="../assets/img/gallery-nets.png" alt="Elite Cricket Training" class="img-fluid rounded-4 shadow-lg" style="border: 1px solid rgba(255,255,255,0.1); filter: brightness(0.9) contrast(1.1);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Our Foundation</span>
+        <h2 class="section-title">Core Institutional Values</h2>
+        <p class="section-desc mx-auto">These values define our daily training ethics, our tournament sportsmanship, and our coaching interactions.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Value 1 -->
+        <div class="col-lg-3 col-md-6 col-sm-6 reveal">
+          <div class="card bg-secondary-subtle border-color p-4 h-100">
+            <div class="performance-icon-box mb-3 bg-dark text-accent"><i class="bi bi-clock-fill"></i></div>
+            <h3 class="h5 text-uppercase mb-2 text-light">Discipline</h3>
+            <p class="text-muted mb-0" style="font-size:0.85rem">Punctual attendance, kit maintenance, and professional practice habits are non-negotiable foundations.</p>
+          </div>
+        </div>
+
+        <!-- Value 2 -->
+        <div class="col-lg-3 col-md-6 col-sm-6 reveal">
+          <div class="card bg-secondary-subtle border-color p-4 h-100">
+            <div class="performance-icon-box mb-3 bg-dark text-accent"><i class="bi bi-shield-shaded"></i></div>
+            <h3 class="h5 text-uppercase mb-2 text-light">Confidence</h3>
+            <p class="text-muted mb-0" style="font-size:0.85rem">Building positive mental posture to counter fast bowling paces and handle stressful run chases.</p>
+          </div>
+        </div>
+
+        <!-- Value 3 -->
+        <div class="col-lg-3 col-md-6 col-sm-6 reveal">
+          <div class="card bg-secondary-subtle border-color p-4 h-100">
+            <div class="performance-icon-box mb-3 bg-dark text-accent"><i class="bi bi-graph-up-arrow"></i></div>
+            <h3 class="h5 text-uppercase mb-2 text-light">Performance</h3>
+            <p class="text-muted mb-0" style="font-size:0.85rem">Every training run, catch, and shot is tracked to ensure players grow in physical efficiency and skill levels.</p>
+          </div>
+        </div>
+
+        <!-- Value 4 -->
+        <div class="col-lg-3 col-md-6 col-sm-6 reveal">
+          <div class="card bg-secondary-subtle border-color p-4 h-100">
+            <div class="performance-icon-box mb-3 bg-dark text-accent"><i class="bi bi-people-fill"></i></div>
+            <h3 class="h5 text-uppercase mb-2 text-light">Teamwork</h3>
+            <p class="text-muted mb-0" style="font-size:0.85rem">Fostering shared tournament responsibilities, backup supporting running, and unified team goals.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Complete Coaching Methodology Timeline -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">How We Build Cricketers</span>
+        <h2 class="section-title">The Complete Methodology</h2>
+        <p class="section-desc mx-auto">Our four-step training loop is designed to isolate weaknesses, rebuild muscle memory, and test execution.</p>
+      </div>
+
+      <div class="row g-5">
+        <div class="col-lg-6 reveal">
+          <div class="d-flex gap-4 mb-5">
+            <div class="performance-icon-box flex-shrink-0" style="width: 50px; height:50px;"><h4 class="mb-0 text-accent">01</h4></div>
+            <div>
+              <h3 class="h5 text-uppercase mb-2">Technical Auditing (Assess)</h3>
+              <p class="text-secondary">We begin with physical endurance testing, sprint timing records, and front/back-foot batting camera captures. This helps our staff pinpoint specific release angles or balance shifts that require correction.</p>
+            </div>
+          </div>
+
+          <div class="d-flex gap-4 mb-5">
+            <div class="performance-icon-box flex-shrink-0" style="width: 50px; height:50px;"><h4 class="mb-0 text-accent">02</h4></div>
+            <div>
+              <h3 class="h5 text-uppercase mb-2">Biomechanics Optimization (Train)</h3>
+              <p class="text-secondary">Using targeted net bowling sessions, programmable speed machines, and specific agility cones, we rebuild batting stances, bowling strides, and ground diving instincts.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal">
+          <div class="d-flex gap-4 mb-5">
+            <div class="performance-icon-box flex-shrink-0" style="width: 50px; height:50px;"><h4 class="mb-0 text-accent">03</h4></div>
+            <div>
+              <h3 class="h5 text-uppercase mb-2">Game Simulation (Compete)</h3>
+              <p class="text-secondary">Static nets can sometimes build safe habits. We push players into scenario practices, weekend club friendly matches, and tournament formats to build realistic run-chase mental patterns.</p>
+            </div>
+          </div>
+
+          <div class="d-flex gap-4">
+            <div class="performance-icon-box flex-shrink-0" style="width: 50px; height:50px;"><h4 class="mb-0 text-accent">04</h4></div>
+            <div>
+              <h3 class="h5 text-uppercase mb-2">Data Evolution Loop (Evolve)</h3>
+              <p class="text-secondary">Every session is backed by scorecards and coach feedback sheets linked to the online student portal. Regular progress reviews keep players working on clear objectives.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academy Gallery Strip -->
+  <section class="section section-dark text-center">
+    <div class="container reveal">
+      <h2 class="section-title mb-4">WANT TO SEE THE FACILITIES IN PERSON?</h2>
+      <p class="text-secondary mx-auto mb-5" style="max-width:600px">Tour our turf grounds, meet the head coach, check out our bowling machine rigs, and get a professional skill assessment.</p>
+      <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+        <a href="academy.html" class="btn btn-premium btn-premium-outline btn-premium-white">Explore Gallery</a>
+        <a href="contact.html" class="btn btn-premium btn-premium-accent">Schedule Campus Tour</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo">
+            <i class="bi bi-trophy-fill text-accent"></i> ELITE
+          </div>
+          <p class="footer-desc">
+            A premium sports training academy built to identify talents, refine batting and bowling physics, improve cardiovascular fitness, and foster professional game-play.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Academy</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="academy.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Book a Trial</a></li>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="matches.html">Matches & Selections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="coming-soon.html">FAQ Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="footer-desc mb-3" style="font-size:0.8rem">Subscribe to receive selections trials details, tournament logs, and training tips.</p>
+          <form class="needs-validation-premium" novalidate>
+            <div class="d-flex gap-2">
+              <input type="email" class="form-control-premium flex-grow-1" placeholder="Your Email" required style="font-size:0.8rem">
+              <button type="submit" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase px-3">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-between d-md-flex justify-content-between align-items-center">
+        <p class="mb-0">© 2026 Elite Cricket Academy. All Rights Reserved.</p>
+        <p class="mb-0 mt-2 mt-md-0"><a href="coming-soon.html" class="text-muted">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top"><i class="bi bi-arrow-up-short" style="font-size:1.5rem"></i></button>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

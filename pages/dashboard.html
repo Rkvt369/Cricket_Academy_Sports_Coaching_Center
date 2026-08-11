@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Mobile Menu Trigger -->
+  <button class="dashboard-toggle-btn" id="sidebar-toggle" title="Toggle Sidebar">
+    <i class="bi bi-grid-fill"></i>
+  </button>
+
+  <!-- Top Glassmorphism Dashboard Navbar -->
+  <nav class="navbar navbar-premium fixed-top py-2">
+    <div class="container-fluid px-md-4">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      
+      <div class="d-flex align-items-center gap-3">
+        <!-- Notification Bell Dropdown -->
+        <div class="dropdown">
+          <a href="#" class="btn btn-premium-outline btn-premium-sm px-2 text-primary" data-bs-toggle="dropdown" aria-expanded="false" id="notifDropdown">
+            <i class="bi bi-bell-fill"></i>
+            <span class="position-absolute top-0 start-100 translate-middle p-1 bg-danger border border-light rounded-circle"></span>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end border-color p-0 shadow-lg" aria-labelledby="notifDropdown" style="width: 320px; font-size:0.85rem">
+            <li class="p-3 border-bottom border-color d-flex justify-content-between align-items-center bg-secondary-subtle">
+              <span class="fw-bold text-uppercase" style="font-family:var(--font-heading)">Notifications</span>
+              <a href="#" class="text-accent" style="font-size:0.75rem">Mark all read</a>
+            </li>
+            <li>
+              <a class="dropdown-item p-3 border-bottom border-color d-flex align-items-start gap-2" href="matches-dashboard.html">
+                <i class="bi bi-calendar-event text-accent mt-1"></i>
+                <div>
+                  <h6 class="mb-0 fw-bold" style="font-size:0.8rem">U-15 Match Scheduled</h6>
+                  <p class="text-muted mb-0 mt-1" style="font-size:0.75rem">Practice match vs St. Xavier's on Sat 15 Aug at 07:00 AM.</p>
+                  <span class="text-muted d-block mt-1" style="font-size:0.65rem">2 hours ago</span>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item p-3 border-bottom border-color d-flex align-items-start gap-2" href="feedback.html">
+                <i class="bi bi-chat-left-text text-accent mt-1"></i>
+                <div>
+                  <h6 class="mb-0 fw-bold" style="font-size:0.8rem">Coach Feedback Added</h6>
+                  <p class="text-muted mb-0 mt-1" style="font-size:0.75rem">Rahul Sharma left feedback for your Batting Session on 08 Aug.</p>
+                  <span class="text-muted d-block mt-1" style="font-size:0.65rem">1 day ago</span>
+                </div>
+              </a>
+            </li>
+            <li class="p-2 text-center">
+              <a href="settings.html" class="text-primary fw-bold" style="font-size:0.75rem">View All Alerts</a>
+            </li>
+          </ul>
+        </div>
+
+        <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+          <i class="bi bi-moon-stars-fill"></i>
+        </a>
+        
+        <!-- User Quick Profile Info -->
+        <div class="d-none d-sm-flex align-items-center gap-2">
+          
+          <div class="text-start">
+            <h6 class="student-name-lbl mb-0 fw-bold text-uppercase" style="font-size:0.75rem">Loading...</h6>
+            <span class="student-role-lbl text-muted" style="font-size:0.65rem">Loading...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-wrapper">
+    <!-- Dashboard Sidebar Navigation -->
+    <aside class="dashboard-sidebar">
+      <div class="p-4 border-bottom border-color text-center">
+        
+        <h5 class="student-name-lbl text-uppercase mb-1" style="font-size:1.1rem">Arjun Kumar</h5>
+        <span class="student-id-lbl text-muted d-block mb-2" style="font-size:0.75rem">STU-102</span>
+        <span class="badge bg-success-subtle text-success border border-success-subtle py-1 px-3 student-batch-lbl" style="font-size:0.7rem">U-15 Batch</span>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li class="sidebar-item active"><a href="dashboard.html"><i class="bi bi-speedometer2"></i> Overview</a></li>
+        <li class="sidebar-item"><a href="schedule.html"><i class="bi bi-calendar3"></i> My Schedule</a></li>
+        <li class="sidebar-item"><a href="attendance.html"><i class="bi bi-calendar-check"></i> Attendance</a></li>
+        <li class="sidebar-item"><a href="progress.html"><i class="bi bi-graph-up"></i> Progress Details</a></li>
+        <li class="sidebar-item"><a href="feedback.html"><i class="bi bi-chat-right-text"></i> Coach Feedback</a></li>
+        <li class="sidebar-item"><a href="matches-dashboard.html"><i class="bi bi-trophy"></i> Matches</a></li>
+        <li class="sidebar-item"><a href="profile.html"><i class="bi bi-person-circle"></i> Student Profile</a></li>
+        <li class="sidebar-item"><a href="settings.html"><i class="bi bi-gear"></i> Settings</a></li>
+        <li class="sidebar-item border-top border-color mt-3"><a href="#" class="logout-btn text-danger"><i class="bi bi-box-arrow-left text-danger"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="dashboard-content-area">
+      <!-- Welcome Header Banner -->
+      <div class="row align-items-center g-3 mb-5">
+        <div class="col-md-8">
+          <h1 class="h2 text-uppercase mb-1">Good Morning, <span class="student-name-lbl text-accent">Arjun</span>!</h1>
+          <p class="text-secondary mb-0">Ready for today's training session? Ensure your white kits are dry for Saturday's match.</p>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <span class="badge bg-success border border-success py-2 px-3 fw-bold text-uppercase d-inline-flex align-items-center gap-2" style="font-size:0.75rem"><i class="bi bi-activity"></i> Status: Match Ready</span>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Counters Grid -->
+      <div class="row g-4 mb-5">
+        <!-- Attendance count -->
+        <div class="col-lg-3 col-sm-6">
+          <div class="card p-3 border-color shadow-sm h-100 bg-secondary-subtle">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <span class="text-muted text-uppercase fw-bold" style="font-size:0.75rem; letter-spacing:0.05em">Attendance Rate</span>
+              <div class="performance-icon-box m-0 bg-success-subtle text-success" style="width:36px; height:36px;"><i class="bi bi-calendar-check-fill" style="font-size:0.95rem"></i></div>
+            </div>
+            <h3 class="mb-1 display-font text-primary attendance-percent-lbl">92%</h3>
+            <span class="text-muted" style="font-size:0.75rem">Target: 90% Minimum</span>
+          </div>
+        </div>
+
+        <!-- Progress status -->
+        <div class="col-lg-3 col-sm-6">
+          <div class="card p-3 border-color shadow-sm h-100 bg-secondary-subtle">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <span class="text-muted text-uppercase fw-bold" style="font-size:0.75rem; letter-spacing:0.05em">Average Skill Level</span>
+              <div class="performance-icon-box m-0 bg-primary-subtle text-primary" style="width:36px; height:36px;"><i class="bi bi-graph-up-arrow" style="font-size:0.95rem"></i></div>
+            </div>
+            <h3 class="mb-1 display-font text-primary">87%</h3>
+            <span class="text-muted" style="font-size:0.75rem">+4% Performance Change</span>
+          </div>
+        </div>
+
+        <!-- Sessions completed count -->
+        <div class="col-lg-3 col-sm-6">
+          <div class="card p-3 border-color shadow-sm h-100 bg-secondary-subtle">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <span class="text-muted text-uppercase fw-bold" style="font-size:0.75rem; letter-spacing:0.05em">Sessions Completed</span>
+              <div class="performance-icon-box m-0 bg-dark text-accent" style="width:36px; height:36px;"><i class="bi bi-award-fill" style="font-size:0.95rem"></i></div>
+            </div>
+            <h3 class="mb-1 display-font text-primary">34</h3>
+            <span class="text-muted" style="font-size:0.75rem">Since Jan 2026 Registration</span>
+          </div>
+        </div>
+
+        <!-- Upcoming match ticker -->
+        <div class="col-lg-3 col-sm-6">
+          <div class="card p-3 border-color shadow-sm h-100 bg-secondary-subtle">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <span class="text-muted text-uppercase fw-bold" style="font-size:0.75rem; letter-spacing:0.05em">Next Fixture</span>
+              <div class="performance-icon-box m-0 bg-warning-subtle text-warning" style="width:36px; height:36px;"><i class="bi bi-trophy-fill" style="font-size:0.95rem"></i></div>
+            </div>
+            <h3 class="mb-1 display-font text-primary">3 Days</h3>
+            <span class="text-muted" style="font-size:0.75rem">Practice Match vs St. Xavier's</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Columns -->
+      <div class="row g-4">
+        <!-- Todays session & Feedbacks col -->
+        <div class="col-lg-8">
+          <!-- Today's Training session widget -->
+          <div class="card border-color mb-4 shadow-sm">
+            <div class="card-header bg-secondary border-color text-light p-3">
+              <h3 class="h6 mb-0 text-uppercase fw-bold"><i class="bi bi-stopwatch text-accent me-2"></i> Today's Schedule Session</h3>
+            </div>
+            <div class="card-body p-4">
+              <div class="d-flex flex-wrap justify-content-between align-items-center">
+                <div>
+                  <span class="badge bg-success-subtle text-success border border-success-subtle py-1 px-3 mb-2 d-inline-block" style="font-size:0.7rem">Under-15 A Roster</span>
+                  <h4 class="h5 text-uppercase mb-1">Batting Technique & Crease Drills</h4>
+                  <div class="d-flex gap-4 text-muted mt-2" style="font-size:0.85rem">
+                    <span><i class="bi bi-clock-fill"></i> 05:00 PM — 06:30 PM</span>
+                    <span><i class="bi bi-person-badge-fill"></i> Coach: <strong>Rahul Sharma</strong></span>
+                  </div>
+                  <span class="text-muted d-block mt-2" style="font-size:0.8rem"><i class="bi bi-geo-alt-fill text-accent"></i> Location: nets Area 02 (Indoor Complex)</span>
+                </div>
+                <div class="text-end mt-3 mt-sm-0">
+                  <span class="badge bg-primary text-light py-2 px-3 d-block text-uppercase mb-2">Upcoming</span>
+                  <a href="schedule.html" class="btn btn-premium-outline btn-premium-sm p-1 px-3" style="font-size:0.7rem">My Schedule</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coach Feedback Snippet -->
+          <div class="card border-color mb-4 shadow-sm">
+            <div class="card-header bg-secondary border-color text-light p-3">
+              <h3 class="h6 mb-0 text-uppercase fw-bold"><i class="bi bi-chat-right-text text-accent me-2"></i> Recent Coach Feedback</h3>
+            </div>
+            <div class="card-body p-4">
+              <div class="d-flex justify-content-between align-items-start mb-3">
+                <div>
+                  <h4 class="h6 text-uppercase mb-0 fw-bold">Batting Session Feedback</h4>
+                  <span class="text-muted" style="font-size:0.75rem">Date: 08 Aug 2026 | Coach: Rahul Sharma</span>
+                </div>
+                <div class="bg-success-subtle text-success border border-success-subtle px-2 py-1 rounded text-center">
+                  <span class="fw-bold" style="font-size:0.9rem">8.5</span><span style="font-size:0.65rem"> / 10</span>
+                </div>
+              </div>
+              <p class="text-secondary italic mb-3" style="font-size:0.9rem">
+                "Good improvement in front-foot movement against fast bowlers. Continue working on shot selection under pressure and avoid playing across the line early on."
+              </p>
+              <a href="feedback.html" class="btn btn-premium btn-premium-outline btn-premium-sm w-100 text-center text-uppercase" style="font-size:0.75rem">Read Feedback History</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar Skills radar chart col -->
+        <div class="col-lg-4">
+          <div class="card border-color shadow-sm h-100">
+            <div class="card-header bg-secondary border-color text-light p-3">
+              <h3 class="h6 mb-0 text-uppercase fw-bold"><i class="bi bi-pie-chart text-accent me-2"></i> Player Skill Radar</h3>
+            </div>
+            <div class="card-body p-4 d-flex flex-column align-items-center justify-content-center">
+              <div style="width:100%; height:260px; position:relative;">
+                <canvas id="skillsRadarChart"></canvas>
+              </div>
+              <p class="text-muted text-center mt-3 mb-0" style="font-size:0.8rem">Isolating 6 core batting, bowling, fielding and agility coordinates.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/dashboard.js"></script>
+</body>
+</html>

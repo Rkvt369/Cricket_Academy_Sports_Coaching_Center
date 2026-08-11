@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl navbar-premium fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="burger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Home <i class="bi bi-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-premium" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-item" href="index.html">Classic Home</a></li>
+              <li><a class="dropdown-item" href="home2.html">Interactive Home</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Academy</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="coaches.html">Coaches</a></li>
+          <li class="nav-item"><a class="nav-link" href="academy.html">Facilities</a></li>
+          <li class="nav-item active"><a class="nav-link" href="matches.html">Matches</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            <i class="bi bi-moon-stars-fill"></i>
+          </a>
+          <a href="#" id="lang-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            RTL
+          </a>
+          <a href="login.html" class="btn btn-premium-outline btn-premium-sm text-uppercase">Login</a>
+          <a href="dashboard.html" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header-premium">
+    <div class="page-header-bg"></div>
+    <div class="container page-header-content">
+      <h1 class="page-header-title">Fixtures & Selections</h1>
+      <ul class="breadcrumb-premium">
+        <li><a href="index.html">Home</a></li>
+        <li>Matches & Selections</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Event Board Details -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Event Lists -->
+        <div class="col-lg-8 reveal">
+          <h2 class="text-uppercase mb-4">Upcoming Selection Trials</h2>
+          
+          <!-- Trial 1 -->
+          <div class="event-card">
+            <div class="event-date-box">
+              <span class="event-date-day">24</span>
+              <span class="event-date-month">AUG</span>
+              <span class="event-date-badge">TRIAL</span>
+            </div>
+            <div class="event-body">
+              <div class="event-info">
+                <h3 class="event-title">U-15 District Selection Trials</h3>
+                <div class="event-meta">
+                  <span><i class="bi bi-clock-fill"></i> 09:00 AM — 01:00 PM</span>
+                  <span><i class="bi bi-geo-alt-fill"></i> Ground 01 (Elite Nets)</span>
+                </div>
+                <span class="text-muted mt-2" style="font-size:0.8rem">Eligibility: Players born after 01 Jan 2011. Colored clothing required.</span>
+              </div>
+              <a href="#trial-form-section" class="btn btn-premium btn-premium-accent btn-premium-sm">Register</a>
+            </div>
+          </div>
+
+          <!-- Trial 2 -->
+          <div class="event-card">
+            <div class="event-date-box">
+              <span class="event-date-day">28</span>
+              <span class="event-date-month">AUG</span>
+              <span class="event-date-badge">TRIAL</span>
+            </div>
+            <div class="event-body">
+              <div class="event-info">
+                <h3 class="event-title">U-19 Club Team Selection Camp</h3>
+                <div class="event-meta">
+                  <span><i class="bi bi-clock-fill"></i> 08:30 AM — 12:30 PM</span>
+                  <span><i class="bi bi-geo-alt-fill"></i> Ground 01 (Elite Nets)</span>
+                </div>
+                <span class="text-muted mt-2" style="font-size:0.8rem">Eligibility: Players born after 01 Jan 2007. White-kit dress code.</span>
+              </div>
+              <a href="#trial-form-section" class="btn btn-premium btn-premium-accent btn-premium-sm">Register</a>
+            </div>
+          </div>
+
+          <h2 class="text-uppercase mt-5 mb-4">Practice & League Fixtures</h2>
+
+          <!-- Match 1 -->
+          <div class="event-card">
+            <div class="event-date-box">
+              <span class="event-date-day">15</span>
+              <span class="event-date-month">AUG</span>
+              <span class="event-date-badge">MATCH</span>
+            </div>
+            <div class="event-body">
+              <div class="event-info">
+                <h3 class="event-title">U-15 Practice Match vs St. Xavier's</h3>
+                <div class="event-meta">
+                  <span><i class="bi bi-clock-fill"></i> 07:00 AM — 11:30 AM</span>
+                  <span><i class="bi bi-geo-alt-fill"></i> Net Pitch 02</span>
+                </div>
+                <span class="text-muted mt-2" style="font-size:0.8rem">White-kit clothing. Selected squad members will receive SMS notifications.</span>
+              </div>
+              <span class="badge bg-secondary-subtle text-secondary border border-secondary-subtle py-2 px-3 align-self-center mt-3 mt-sm-0">Friendly Match</span>
+            </div>
+          </div>
+
+          <!-- Match 2 -->
+          <div class="event-card">
+            <div class="event-date-box">
+              <span class="event-date-day">18</span>
+              <span class="event-date-month">AUG</span>
+              <span class="event-date-badge">MATCH</span>
+            </div>
+            <div class="event-body">
+              <div class="event-info">
+                <h3 class="event-title">Advanced Squad vs Delhi Gymkhana XI</h3>
+                <div class="event-meta">
+                  <span><i class="bi bi-clock-fill"></i> 09:30 AM — 04:30 PM</span>
+                  <span><i class="bi bi-geo-alt-fill"></i> Academy Main Ground</span>
+                </div>
+                <span class="text-muted mt-2" style="font-size:0.8rem">Limited overs 50-over match. Colored clothing kit.</span>
+              </div>
+              <span class="badge bg-primary-subtle text-primary border border-primary-subtle py-2 px-3 align-self-center mt-3 mt-sm-0">League Match</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Registration form -->
+        <div class="col-lg-4 reveal" id="trial-form-section">
+          <div class="card p-4 border-color bg-secondary-subtle shadow-sm">
+            <h4 class="h5 text-uppercase mb-3 text-light">Register For Selection Trial</h4>
+            <p class="text-muted mb-4" style="font-size:0.85rem">Submit this form to register for upcoming talent selection camps. Our coaching staff will email your trial roster number.</p>
+            
+            <form class="needs-validation-premium" novalidate>
+              <div class="form-group-premium">
+                <label class="form-label-premium">Candidate Name</label>
+                <input type="text" class="form-control-premium w-100" required>
+                <div class="invalid-feedback-premium">Please enter candidate's name.</div>
+              </div>
+
+              <div class="form-group-premium">
+                <label class="form-label-premium">Date of Birth</label>
+                <input type="date" class="form-control-premium w-100" required>
+                <div class="invalid-feedback-premium">Please enter candidate's date of birth.</div>
+              </div>
+
+              <div class="form-group-premium">
+                <label class="form-label-premium">Select Trial Event</label>
+                <select class="form-control-premium w-100" required>
+                  <option value="" disabled selected>Select event</option>
+                  <option value="u15">U-15 District Trials (24 Aug)</option>
+                  <option value="u19">U-19 Club Selection Camp (28 Aug)</option>
+                </select>
+                <div class="invalid-feedback-premium">Please select a trial event.</div>
+              </div>
+
+              <div class="form-group-premium">
+                <label class="form-label-premium">Preferred Playing Role</label>
+                <select class="form-control-premium w-100" required>
+                  <option value="" disabled selected>Select playing role</option>
+                  <option value="batsman">Opening Batsman / Top-Order</option>
+                  <option value="fast-bowler">Fast / Medium Pace Bowler</option>
+                  <option value="spin-bowler">Spin Bowler</option>
+                  <option value="all-rounder">All-Rounder</option>
+                  <option value="keeper">Wicketkeeper Batsman</option>
+                </select>
+                <div class="invalid-feedback-premium">Please select your primary role.</div>
+              </div>
+
+              <div class="form-group-premium">
+                <label class="form-label-premium">Parent Email Address</label>
+                <input type="email" class="form-control-premium w-100" required>
+                <div class="invalid-feedback-premium">Please enter a valid email address.</div>
+              </div>
+
+              <div class="form-group-premium">
+                <label class="form-label-premium">Parent Phone Number</label>
+                <input type="tel" class="form-control-premium w-100" required>
+                <div class="invalid-feedback-premium">Please enter your phone number.</div>
+              </div>
+
+              <button type="submit" class="btn btn-premium btn-premium-accent w-100 mt-2 text-uppercase">Register for Trial</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo">
+            <i class="bi bi-trophy-fill text-accent"></i> ELITE
+          </div>
+          <p class="footer-desc">
+            A premium sports training academy built to identify talents, refine batting and bowling physics, improve cardiovascular fitness, and foster professional game-play.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Academy</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="academy.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Book a Trial</a></li>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="matches.html">Matches & Selections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="coming-soon.html">FAQ Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="footer-desc mb-3" style="font-size:0.8rem">Subscribe to receive selections trials details, tournament logs, and training tips.</p>
+          <form class="needs-validation-premium" novalidate>
+            <div class="d-flex gap-2">
+              <input type="email" class="form-control-premium flex-grow-1" placeholder="Your Email" required style="font-size:0.8rem">
+              <button type="submit" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase px-3">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-between d-md-flex justify-content-between align-items-center">
+        <p class="mb-0">© 2026 Elite Cricket Academy. All Rights Reserved.</p>
+        <p class="mb-0 mt-2 mt-md-0"><a href="coming-soon.html" class="text-muted">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top"><i class="bi bi-arrow-up-short" style="font-size:1.5rem"></i></button>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Mobile Menu Trigger -->
+  <button class="dashboard-toggle-btn" id="sidebar-toggle" title="Toggle Sidebar">
+    <i class="bi bi-grid-fill"></i>
+  </button>
+
+  <!-- Top Glassmorphism Dashboard Navbar -->
+  <nav class="navbar navbar-premium fixed-top py-2">
+    <div class="container-fluid px-md-4">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+          <i class="bi bi-moon-stars-fill"></i>
+        </a>
+        
+        <div class="d-none d-sm-flex align-items-center gap-2">
+          
+          <div class="text-start">
+            <h6 class="student-name-lbl mb-0 fw-bold text-uppercase" style="font-size:0.75rem">Loading...</h6>
+            <span class="student-role-lbl text-muted" style="font-size:0.65rem">Loading...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-wrapper">
+    <!-- Dashboard Sidebar Navigation -->
+    <aside class="dashboard-sidebar">
+      <div class="p-4 border-bottom border-color text-center">
+        
+        <h5 class="student-name-lbl text-uppercase mb-1" style="font-size:1.1rem">Arjun Kumar</h5>
+        <span class="student-id-lbl text-muted d-block mb-2" style="font-size:0.75rem">STU-102</span>
+        <span class="badge bg-success-subtle text-success border border-success-subtle py-1 px-3 student-batch-lbl" style="font-size:0.7rem">U-15 Batch</span>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li class="sidebar-item"><a href="dashboard.html"><i class="bi bi-speedometer2"></i> Overview</a></li>
+        <li class="sidebar-item"><a href="schedule.html"><i class="bi bi-calendar3"></i> My Schedule</a></li>
+        <li class="sidebar-item"><a href="attendance.html"><i class="bi bi-calendar-check"></i> Attendance</a></li>
+        <li class="sidebar-item active"><a href="progress.html"><i class="bi bi-graph-up"></i> Progress Details</a></li>
+        <li class="sidebar-item"><a href="feedback.html"><i class="bi bi-chat-right-text"></i> Coach Feedback</a></li>
+        <li class="sidebar-item"><a href="matches-dashboard.html"><i class="bi bi-trophy"></i> Matches</a></li>
+        <li class="sidebar-item"><a href="profile.html"><i class="bi bi-person-circle"></i> Student Profile</a></li>
+        <li class="sidebar-item"><a href="settings.html"><i class="bi bi-gear"></i> Settings</a></li>
+        <li class="sidebar-item border-top border-color mt-3"><a href="#" class="logout-btn text-danger"><i class="bi bi-box-arrow-left text-danger"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="dashboard-content-area">
+      <!-- Title Header -->
+      <div class="row align-items-center g-3 mb-5 border-bottom border-color pb-4">
+        <div class="col-md-8">
+          <h1 class="h2 text-uppercase mb-1">Performance Details</h1>
+          <p class="text-secondary mb-0">Review physical fitness scores, technical metrics, and developmental feedback.</p>
+        </div>
+      </div>
+
+      <!-- Skills and Radar split grid -->
+      <div class="row g-4">
+        <!-- Progress Bars Col -->
+        <div class="col-lg-7">
+          <div class="card border-color shadow-sm mb-4">
+            <div class="card-header bg-secondary border-color text-light p-3">
+              <h3 class="h6 mb-0 text-uppercase fw-bold"><i class="bi bi-shield-check text-accent me-2"></i> Skill Progression Meters</h3>
+            </div>
+            <div class="card-body p-4">
+              
+              <!-- Batting -->
+              <div class="mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div>
+                    <span class="fw-bold text-uppercase" style="font-size:0.85rem">Batting Consistency</span>
+                    <span class="badge bg-success-subtle text-success border border-success-subtle ms-2" style="font-size:0.65rem">On Track</span>
+                  </div>
+                  <span class="fw-bold progress-val-batting" style="font-size:0.85rem">82%</span>
+                </div>
+                <div class="performance-progress-bar mt-0" style="height:8px">
+                  <div class="performance-progress-fill progress-bar-batting" style="width: 0%;"></div>
+                </div>
+                <p class="text-muted mt-2 mb-0" style="font-size:0.75rem"><strong>Coach Note:</strong> Front foot drives are clean; work on pull shots balance.</p>
+              </div>
+
+              <!-- Bowling -->
+              <div class="mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div>
+                    <span class="fw-bold text-uppercase" style="font-size:0.85rem">Bowling Seam & Pace</span>
+                    <span class="badge bg-warning-subtle text-warning border border-warning-subtle ms-2" style="font-size:0.65rem">Needs Work</span>
+                  </div>
+                  <span class="fw-bold progress-val-bowling" style="font-size:0.85rem">72%</span>
+                </div>
+                <div class="performance-progress-bar mt-0" style="height:8px">
+                  <div class="performance-progress-fill progress-bar-bowling" style="width: 0%;"></div>
+                </div>
+                <p class="text-muted mt-2 mb-0" style="font-size:0.75rem"><strong>Coach Note:</strong> Work on seam release consistency and bowling line.</p>
+              </div>
+
+              <!-- Fielding -->
+              <div class="mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div>
+                    <span class="fw-bold text-uppercase" style="font-size:0.85rem">Fielding Reflexes</span>
+                    <span class="badge bg-success-subtle text-success border border-success-subtle ms-2" style="font-size:0.65rem">Excellent</span>
+                  </div>
+                  <span class="fw-bold progress-val-fielding" style="font-size:0.85rem">90%</span>
+                </div>
+                <div class="performance-progress-bar mt-0" style="height:8px">
+                  <div class="performance-progress-fill progress-bar-fielding" style="width: 0%;"></div>
+                </div>
+                <p class="text-muted mt-2 mb-0" style="font-size:0.75rem"><strong>Coach Note:</strong> Excellent catches on boundaries and reflex throws.</p>
+              </div>
+
+              <!-- Fitness -->
+              <div class="mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div>
+                    <span class="fw-bold text-uppercase" style="font-size:0.85rem">Agility & Fitness</span>
+                    <span class="badge bg-success-subtle text-success border border-success-subtle ms-2" style="font-size:0.65rem">On Track</span>
+                  </div>
+                  <span class="fw-bold progress-val-fitness" style="font-size:0.85rem">84%</span>
+                </div>
+                <div class="performance-progress-bar mt-0" style="height:8px">
+                  <div class="performance-progress-fill progress-bar-fitness" style="width: 0%;"></div>
+                </div>
+                <p class="text-muted mt-2 mb-0" style="font-size:0.75rem"><strong>Coach Note:</strong> Sprint run speed levels improved. Core muscles are solid.</p>
+              </div>
+
+              <!-- Game Awareness -->
+              <div class="mb-4">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div>
+                    <span class="fw-bold text-uppercase" style="font-size:0.85rem">Game Awareness</span>
+                    <span class="badge bg-success-subtle text-success border border-success-subtle ms-2" style="font-size:0.65rem">On Track</span>
+                  </div>
+                  <span class="fw-bold progress-val-game-awareness" style="font-size:0.85rem">78%</span>
+                </div>
+                <div class="performance-progress-bar mt-0" style="height:8px">
+                  <div class="performance-progress-fill progress-bar-game-awareness" style="width: 0%;"></div>
+                </div>
+                <p class="text-muted mt-2 mb-0" style="font-size:0.75rem"><strong>Coach Note:</strong> Displays high tactical intelligence during field adjustment rounds.</p>
+              </div>
+
+              <!-- Mental Strength -->
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <div>
+                    <span class="fw-bold text-uppercase" style="font-size:0.85rem">Mental Strength</span>
+                    <span class="badge bg-success-subtle text-success border border-success-subtle ms-2" style="font-size:0.65rem">Excellent</span>
+                  </div>
+                  <span class="fw-bold progress-val-mental-strength" style="font-size:0.85rem">80%</span>
+                </div>
+                <div class="performance-progress-bar mt-0" style="height:8px">
+                  <div class="performance-progress-fill progress-bar-mental-strength" style="width: 0%;"></div>
+                </div>
+                <p class="text-muted mt-2 mb-0" style="font-size:0.75rem"><strong>Coach Note:</strong> Stays confident and focused during stressful matches.</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Radar Chart Col -->
+        <div class="col-lg-5">
+          <div class="card border-color shadow-sm h-100">
+            <div class="card-header bg-secondary border-color text-light p-3">
+              <h3 class="h6 mb-0 text-uppercase fw-bold"><i class="bi bi-pie-chart text-accent me-2"></i> Player Skill Radar</h3>
+            </div>
+            <div class="card-body p-4 d-flex flex-column align-items-center justify-content-center">
+              <div style="width:100%; height:320px; position:relative;">
+                <canvas id="skillsRadarChart"></canvas>
+              </div>
+              <p class="text-muted text-center mt-3 mb-0" style="font-size:0.8rem">Isolating 6 core batting, bowling, fielding and agility coordinates.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/dashboard.js"></script>
+</body>
+</html>

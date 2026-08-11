@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+  
+  <style>
+    .filter-btn {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+      padding: 0.6rem 1.5rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      background-color: transparent;
+      color: var(--text-secondary);
+      transition: all var(--transition-fast);
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background-color: var(--primary-color);
+      color: var(--text-light);
+      border-color: var(--primary-color);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl navbar-premium fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="burger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Home <i class="bi bi-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-premium" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-item" href="index.html">Classic Home</a></li>
+              <li><a class="dropdown-item" href="home2.html">Interactive Home</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Academy</a></li>
+          <li class="nav-item"><a class="nav-link active" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="coaches.html">Coaches</a></li>
+          <li class="nav-item"><a class="nav-link" href="academy.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="matches.html">Matches</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            <i class="bi bi-moon-stars-fill"></i>
+          </a>
+          <a href="#" id="lang-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            RTL
+          </a>
+          <a href="login.html" class="btn btn-premium-outline btn-premium-sm text-uppercase">Login</a>
+          <a href="dashboard.html" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header-premium">
+    <div class="page-header-bg"></div>
+    <div class="container page-header-content">
+      <h1 class="page-header-title">Coaching Programs</h1>
+      <ul class="breadcrumb-premium">
+        <li><a href="index.html">Home</a></li>
+        <li>Programs</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Programs List and Filter Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Structured Classes</span>
+        <h2 class="section-title">CHOOSE YOUR PATHWAY</h2>
+        <p class="section-desc mx-auto">We provide tailored programs for young aspirants learning the basics, teenagers looking to refine tactics, and club athletes preparing for state trials.</p>
+        
+        <!-- Filter Controls -->
+        <div class="d-flex flex-wrap justify-content-center gap-2 mt-4">
+          <button class="filter-btn active" data-filter="all">All Programs</button>
+          <button class="filter-btn" data-filter="junior">Juniors (6-10 Yrs)</button>
+          <button class="filter-btn" data-filter="youth">Youth (11-15 Yrs)</button>
+          <button class="filter-btn" data-filter="senior">Advanced & Elite (16+ Yrs)</button>
+        </div>
+      </div>
+
+      <div class="row g-4" id="programs-grid">
+        <!-- Junior Cricket -->
+        <div class="col-lg-6 program-item-col" data-category="junior">
+          <div class="card border-color h-100 overflow-hidden">
+            <div class="row g-0 h-100">
+              <div class="col-md-5" style="position:relative; min-height:250px;">
+                <img src="../assets/img/program-junior.png" alt="Junior Cricket" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0">
+                <span class="program-age-tag">Age: 6–10 Yrs</span>
+              </div>
+              <div class="col-md-7 d-flex flex-column">
+                <div class="card-body p-4 d-flex flex-column h-100">
+                  <h3 class="h4 text-uppercase mb-2">Junior Cricket Program</h3>
+                  <p class="text-muted mb-3 flex-grow-1" style="font-size:0.875rem">Fostering coordination, spatial awareness, and basic rules through active sports. Great for building character and confidence.</p>
+                  
+                  <h5 class="form-label-premium mb-2">Focus Points</h5>
+                  <ul class="program-details-list mb-4">
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Hand-Eye Coordination drills</li>
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Safe soft-ball bat swings</li>
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Bowling arm rotation alignment</li>
+                  </ul>
+                  
+                  <div class="mt-auto">
+                    <a href="program-details.html?program=junior" class="btn btn-premium btn-premium-primary btn-premium-sm w-100 text-center">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Youth Development -->
+        <div class="col-lg-6 program-item-col" data-category="youth">
+          <div class="card border-color h-100 overflow-hidden">
+            <div class="row g-0 h-100">
+              <div class="col-md-5" style="position:relative; min-height:250px;">
+                <img src="../assets/img/program-youth.png" alt="Youth Development" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0">
+                <span class="program-age-tag">Age: 11–15 Yrs</span>
+              </div>
+              <div class="col-md-7 d-flex flex-column">
+                <div class="card-body p-4 d-flex flex-column h-100">
+                  <h3 class="h4 text-uppercase mb-2">Youth Development Path</h3>
+                  <p class="text-muted mb-3 flex-grow-1" style="font-size:0.875rem">Refining core skills like back-foot batting cuts, swing lengths, agility jumps, and tactical running coordinates.</p>
+                  
+                  <h5 class="form-label-premium mb-2">Focus Points</h5>
+                  <ul class="program-details-list mb-4">
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Front/Back foot balance drills</li>
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Speed bowling release angle</li>
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Scenario running & field setups</li>
+                  </ul>
+                  
+                  <div class="mt-auto">
+                    <a href="program-details.html?program=youth" class="btn btn-premium btn-premium-primary btn-premium-sm w-100 text-center">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Advanced Performance -->
+        <div class="col-lg-6 program-item-col" data-category="senior">
+          <div class="card border-color h-100 overflow-hidden">
+            <div class="row g-0 h-100">
+              <div class="col-md-5" style="position:relative; min-height:250px;">
+                <img src="../assets/img/program-advanced.png" alt="Advanced Performance" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0">
+                <span class="program-age-tag">Age: 16–21 Yrs</span>
+              </div>
+              <div class="col-md-7 d-flex flex-column">
+                <div class="card-body p-4 d-flex flex-column h-100">
+                  <h3 class="h4 text-uppercase mb-2">Advanced Performance</h3>
+                  <p class="text-muted mb-3 flex-grow-1" style="font-size:0.875rem">For cricketers preparing for league play. Features video analysis checkups and specialized stamina fitness.</p>
+                  
+                  <h5 class="form-label-premium mb-2">Focus Points</h5>
+                  <ul class="program-details-list mb-4">
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> In-depth video stance checks</li>
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Fast pace bounce training</li>
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Cardiorespiratory endurance</li>
+                  </ul>
+                  
+                  <div class="mt-auto">
+                    <a href="program-details.html?program=advanced" class="btn btn-premium btn-premium-primary btn-premium-sm w-100 text-center">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Elite Cricket -->
+        <div class="col-lg-6 program-item-col" data-category="senior">
+          <div class="card border-color h-100 overflow-hidden">
+            <div class="row g-0 h-100">
+              <div class="col-md-5" style="position:relative; min-height:250px;">
+                <img src="../assets/img/program-elite.png" alt="Elite Cricket Training" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0">
+                <span class="program-age-tag">Advanced Players</span>
+              </div>
+              <div class="col-md-7 d-flex flex-column">
+                <div class="card-body p-4 d-flex flex-column h-100">
+                  <h3 class="h4 text-uppercase mb-2">Elite Player Training</h3>
+                  <p class="text-muted mb-3 flex-grow-1" style="font-size:0.875rem">Intensive cohort for experienced club and state-level players, featuring match simulations and high-performance drills.</p>
+                  
+                  <h5 class="form-label-premium mb-2">Focus Points</h5>
+                  <ul class="program-details-list mb-4">
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> High-speed bowling machines</li>
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Match scenario drills</li>
+                    <li><i class="bi bi-circle-fill text-accent" style="font-size:0.5rem"></i> Ranji Trophy / Elite League prep</li>
+                  </ul>
+                  
+                  <div class="mt-auto">
+                    <a href="program-details.html?program=elite" class="btn btn-premium btn-premium-primary btn-premium-sm w-100 text-center">View Details</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Complete Coaching Methodology Strip -->
+  <section class="section section-dark text-center">
+    <div class="container reveal">
+      <h2 class="section-title mb-4">NOT SURE WHICH PROGRAM FITS?</h2>
+      <p class="text-secondary mx-auto mb-5" style="max-width:600px">Get a free technical and physical skill assessment worth $100. Our professional coaches will analyze batting posture, bowling arm release, and fitness levels to recommend a batch.</p>
+      <a href="contact.html" class="btn btn-premium btn-premium-accent">Book Dynamic Assessment</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo">
+            <i class="bi bi-trophy-fill text-accent"></i> ELITE
+          </div>
+          <p class="footer-desc">
+            A premium sports training academy built to identify talents, refine batting and bowling physics, improve cardiovascular fitness, and foster professional game-play.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Academy</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="academy.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Book a Trial</a></li>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="matches.html">Matches & Selections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="coming-soon.html">FAQ Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="footer-desc mb-3" style="font-size:0.8rem">Subscribe to receive selections trials details, tournament logs, and training tips.</p>
+          <form class="needs-validation-premium" novalidate>
+            <div class="d-flex gap-2">
+              <input type="email" class="form-control-premium flex-grow-1" placeholder="Your Email" required style="font-size:0.8rem">
+              <button type="submit" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase px-3">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-between d-md-flex justify-content-between align-items-center">
+        <p class="mb-0">© 2026 Elite Cricket Academy. All Rights Reserved.</p>
+        <p class="mb-0 mt-2 mt-md-0"><a href="coming-soon.html" class="text-muted">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top"><i class="bi bi-arrow-up-short" style="font-size:1.5rem"></i></button>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  
+  <script>
+    // Program Filtering Logic
+    document.addEventListener('DOMContentLoaded', () => {
+      const btns = document.querySelectorAll('.filter-btn');
+      const items = document.querySelectorAll('.program-item-col');
+      
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          
+          const filter = btn.getAttribute('data-filter');
+          items.forEach(item => {
+            const cat = item.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              item.style.display = 'block';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

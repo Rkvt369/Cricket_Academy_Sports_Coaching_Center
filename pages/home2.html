@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE - Interactive Home</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore Elite Cricket Academy's state-of-the-art interactive home page. Discover premium coaching, dynamic performance metrics, advanced sports tech, and targeted training.">
+  <meta name="keywords" content="cricket coaching, elite cricket academy, sports coaching center, video analysis, interactive training">
+  <meta property="og:title" content="Elite Cricket Academy - Interactive Home">
+  <meta property="og:description" content="Next-generation professional sports coaching for future champions. Try our interactive program selector.">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl navbar-premium fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="burger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Home <i class="bi bi-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-premium" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-item" href="index.html">Classic Home</a></li>
+              <li><a class="dropdown-item" href="home2.html">Interactive Home</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Academy</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="coaches.html">Coaches</a></li>
+          <li class="nav-item"><a class="nav-link" href="academy.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="matches.html">Matches</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <!-- Theme Switcher -->
+          <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2" title="Toggle Dark/Light Mode">
+            <i class="bi bi-moon-stars-fill"></i>
+          </a>
+          <!-- RTL Switcher -->
+          <a href="#" id="lang-toggle" class="btn btn-premium-outline btn-premium-sm px-2" title="Switch Language">
+            RTL
+          </a>
+          <a href="login.html" class="btn btn-premium-outline btn-premium-sm text-uppercase">Login</a>
+          <a href="dashboard.html" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SECTION 1: HERO SECTION (Split-Grid Asymmetric Layout with Floating Card) -->
+  <section class="hero-split-section">
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-glow-orb"></div>
+    <div class="container hero-content">
+      <div class="hero-split-grid">
+        <!-- Text Column -->
+        <div class="text-center text-lg-start">
+          <span class="hero-tagline mx-auto mx-lg-0">Advanced Training Engine</span>
+          <h1 class="hero-title" style="font-size: 3.8rem; line-height: 1.1;">
+            TRAIN SMARTER. <span class="text-gradient">PLAY WITH PRECISION.</span>
+          </h1>
+          <p class="hero-desc">
+            An elite coaching ecosystem driving player success. Track dynamic biometric performance, run high-resolution video motion capture audits, and practice under certified BCCI specialists.
+          </p>
+          <div class="d-grid gap-3 d-sm-flex justify-content-sm-center justify-content-lg-start">
+            <a href="contact.html" class="btn btn-premium btn-premium-accent">Schedule Trial</a>
+            <a href="#interactive-programs" class="btn btn-premium btn-premium-white">Explore Pathways</a>
+          </div>
+        </div>
+        
+        <!-- Floating Live Stats Panel Column -->
+        <div class="reveal">
+          <div class="hero-interactive-panel">
+            <div class="panel-header d-flex justify-content-between align-items-center">
+              <span class="text-accent fw-bold text-uppercase" style="font-size: 0.75rem; letter-spacing:0.15em;">Live Performance Index</span>
+              <div class="radar-dots">
+                <span class="radar-dot active"></span>
+                <span class="radar-dot"></span>
+                <span class="radar-dot"></span>
+              </div>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="bg-primary text-light rounded-circle d-flex align-items-center justify-content-center" style="width: 50px; height: 50px; background-color: var(--primary-color);">
+                <i class="bi bi-person-fill" style="font-size:1.5rem"></i>
+              </div>
+              <div>
+                <h5 class="mb-0 text-uppercase fw-bold text-light" style="font-size: 1rem;">Arjun Kumar</h5>
+                <span class="text-accent" style="font-size: 0.75rem;">Under-15 All-Rounder</span>
+              </div>
+            </div>
+            
+            <div class="mb-3">
+              <div class="d-flex justify-content-between text-secondary" style="font-size: 0.8rem;">
+                <span>Fast Bowling Speed Release</span>
+                <span class="text-light fw-bold">82% (118 km/h)</span>
+              </div>
+              <div class="performance-progress-bar mt-1">
+                <div class="performance-progress-fill" style="width: 82%"></div>
+              </div>
+            </div>
+            
+            <div class="mb-4">
+              <div class="d-flex justify-content-between text-secondary" style="font-size: 0.8rem;">
+                <span>Batting Front-Foot Timing</span>
+                <span class="text-light fw-bold">90% Accuracy</span>
+              </div>
+              <div class="performance-progress-bar mt-1">
+                <div class="performance-progress-fill" style="width: 90%"></div>
+              </div>
+            </div>
+            
+            <div class="bg-secondary-subtle p-3 rounded" style="border: 1px solid rgba(255,255,255,0.05); background-color: rgba(255,255,255,0.02)">
+              <div class="d-flex gap-2">
+                <i class="bi bi-quote text-accent" style="font-size: 1.2rem;"></i>
+                <p class="mb-0 text-secondary italic" style="font-size: 0.75rem;">
+                  "Outstanding front-foot bat projection against swing bowling. Speed control has hit prime velocity."
+                </p>
+              </div>
+              <span class="text-accent d-block text-end mt-2" style="font-size: 0.65rem;">— Coach Rahul Sharma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: STATS & METRICS HUB (Dynamic SVG Gauge Counters) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Real-Time Audits</span>
+        <h2 class="section-title">Development Performance Metrics</h2>
+        <p class="section-desc mx-auto">We don't guess player capabilities. We measure, analyze, and train based on high-resolution sports metrics data.</p>
+      </div>
+      
+      <div class="row g-4 justify-content-center text-center">
+        <!-- SVG Metric 1 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="card p-4 border-color bg-secondary shadow-sm h-100 d-flex flex-column align-items-center">
+            <div class="gauge-container mb-3" style="--dashoffset: 34;"> <!-- 283 * (1 - 0.88) = 33.9 -->
+              <svg class="gauge-svg">
+                <circle class="gauge-bg" cx="60" cy="60" r="45"></circle>
+                <circle class="gauge-fill" cx="60" cy="60" r="45"></circle>
+              </svg>
+              <div class="gauge-text text-primary">88%</div>
+            </div>
+            <h4 class="h5 text-uppercase fw-bold mt-2">Batting Control Index</h4>
+            <p class="text-muted mb-0 mt-2" style="font-size:0.85rem">Measures the percentage of middle-face strikes and clean shot executions during spin & seam simulations.</p>
+          </div>
+        </div>
+
+        <!-- SVG Metric 2 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="card p-4 border-color bg-secondary shadow-sm h-100 d-flex flex-column align-items-center">
+            <div class="gauge-container mb-3" style="--dashoffset: 17;"> <!-- 283 * (1 - 0.94) = 16.9 -->
+              <svg class="gauge-svg">
+                <circle class="gauge-bg" cx="60" cy="60" r="45"></circle>
+                <circle class="gauge-fill" cx="60" cy="60" r="45"></circle>
+              </svg>
+              <div class="gauge-text text-primary">94%</div>
+            </div>
+            <h4 class="h5 text-uppercase fw-bold mt-2">Bowling Line & Length</h4>
+            <p class="text-muted mb-0 mt-2" style="font-size:0.85rem">Accuracy assessment capturing landing precision coordinates within targeted good-length match boxes.</p>
+          </div>
+        </div>
+
+        <!-- SVG Metric 3 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="card p-4 border-color bg-secondary shadow-sm h-100 d-flex flex-column align-items-center">
+            <div class="gauge-container mb-3" style="--dashoffset: 25;"> <!-- 283 * (1 - 0.91) = 25.4 -->
+              <svg class="gauge-svg">
+                <circle class="gauge-bg" cx="60" cy="60" r="45"></circle>
+                <circle class="gauge-fill" cx="60" cy="60" r="45"></circle>
+              </svg>
+              <div class="gauge-text text-primary">91%</div>
+            </div>
+            <h4 class="h5 text-uppercase fw-bold mt-2">Fielding Reaction Reflexes</h4>
+            <p class="text-muted mb-0 mt-2" style="font-size:0.85rem">Reaction velocity triggers tracking close-in catch attempts and slip reflex movements under 0.4 seconds.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: HIGH-PERFORMANCE TECH SHOWCASE (Glowing Grid Cards) -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Sports Engineering</span>
+        <h2 class="section-title">Next-Gen Performance Facilities</h2>
+        <p class="section-desc mx-auto">We leverage state-of-the-art sports science tools and sensor telemetry to fast-track player muscle memory.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Tech 1 -->
+        <div class="col-lg-4 reveal">
+          <div class="tech-card-premium">
+            <div class="tech-icon-wrapper">
+              <i class="bi bi-camera-reels-fill"></i>
+            </div>
+            <h3 class="h4 text-uppercase fw-bold text-light mb-3">PitchVision Ball Tracker</h3>
+            <p class="text-secondary mb-0" style="font-size: 0.9rem;">
+              Instant digital feedback tracking ball velocity, pitch map location coordinates, seam rotation vectors, and deviation angle variations. Review details on your student dashboard.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tech 2 -->
+        <div class="col-lg-4 reveal">
+          <div class="tech-card-premium">
+            <div class="tech-icon-wrapper">
+              <i class="bi bi-lightning-charge-fill"></i>
+            </div>
+            <h3 class="h4 text-uppercase fw-bold text-light mb-3">Speed Bowling Radar</h3>
+            <p class="text-secondary mb-0" style="font-size: 0.9rem;">
+              Capture instantaneous bowling velocity logs. Analyze kinetic chain physics, shoulder release leverage, and front-foot block mechanics using advanced speed lasers.
+            </p>
+          </div>
+        </div>
+
+        <!-- Tech 3 -->
+        <div class="col-lg-4 reveal">
+          <div class="tech-card-premium">
+            <div class="tech-icon-wrapper">
+              <i class="bi bi-cpu-fill"></i>
+            </div>
+            <h3 class="h4 text-uppercase fw-bold text-light mb-3">Video Motion Analysis</h3>
+            <p class="text-secondary mb-0" style="font-size: 0.9rem;">
+              High-speed capture cameras (240 FPS) isolate stance posture, bat angles, wrist flexion, and body weight transfer. Compare frame-by-frame overlays with international players.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: INTERACTIVE PROGRAM STREAM SELECTOR (Interactive Tabs) -->
+  <section class="section" id="interactive-programs">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Targeted Streams</span>
+        <h2 class="section-title">Interactive Training Programs</h2>
+        <p class="section-desc mx-auto">Explore our structured curriculums designed to target age-appropriate athletic mechanics and technical execution.</p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="tab-filter-container reveal">
+        <button class="tab-filter-btn active" data-target="program-junior">Junior (6-10 Yrs)</button>
+        <button class="tab-filter-btn" data-target="program-youth">Youth (11-15 Yrs)</button>
+        <button class="tab-filter-btn" data-target="program-advanced">Advanced (16-21 Yrs)</button>
+        <button class="tab-filter-btn" data-target="program-elite">Elite (Pro League)</button>
+      </div>
+
+      <!-- Tab Contents -->
+      <div class="row justify-content-center reveal">
+        <div class="col-lg-10">
+          
+          <!-- Junior -->
+          <div class="program-tab-content active" id="program-junior">
+            <div class="card bg-secondary border-color shadow-lg overflow-hidden">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <img src="../assets/img/program-junior.png" alt="Junior Cricket Training" class="img-fluid w-100 h-100" style="object-fit: cover; min-height: 250px;">
+                </div>
+                <div class="col-md-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+                  <span class="badge bg-primary text-light align-self-start mb-3 py-2 px-3 text-uppercase" style="background-color: var(--primary-color) !important;">Grassroots Level</span>
+                  <h3 class="display-font text-uppercase mb-3" style="font-size:1.8rem">Junior Cricket Academy</h3>
+                  <p class="text-secondary mb-4">
+                    Building the love of the game through hand-eye coordination drills, softball fundamentals, and dynamic team play.
+                  </p>
+                  <ul class="list-unstyled mb-4 text-secondary" style="font-size:0.9rem">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Clean batting swing physics</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Simple bowling action mechanics</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Interactive fielding game cycles</li>
+                  </ul>
+                  <a href="program-details.html?program=junior" class="btn btn-premium btn-premium-primary text-center align-self-start">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Youth -->
+          <div class="program-tab-content" id="program-youth">
+            <div class="card bg-secondary border-color shadow-lg overflow-hidden">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <img src="../assets/img/program-youth.png" alt="Youth Development Academy" class="img-fluid w-100 h-100" style="object-fit: cover; min-height: 250px;">
+                </div>
+                <div class="col-md-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+                  <span class="badge bg-primary text-light align-self-start mb-3 py-2 px-3 text-uppercase" style="background-color: var(--primary-color) !important;">Development Pathway</span>
+                  <h3 class="display-font text-uppercase mb-3" style="font-size:1.8rem">Youth Development Pathway</h3>
+                  <p class="text-secondary mb-4">
+                    Focuses on transition from softballs to hardballs. Teaches match strategy, technical audit refinement, and mental composure.
+                  </p>
+                  <ul class="list-unstyled mb-4 text-secondary" style="font-size:0.9rem">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Structured net sessions and practice matches</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Basic speed and cardiovascular conditioning</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Video analysis baseline setups</li>
+                  </ul>
+                  <a href="program-details.html?program=youth" class="btn btn-premium btn-premium-primary text-center align-self-start">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Advanced -->
+          <div class="program-tab-content" id="program-advanced">
+            <div class="card bg-secondary border-color shadow-lg overflow-hidden">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <img src="../assets/img/program-advanced.png" alt="Advanced Training Cohort" class="img-fluid w-100 h-100" style="object-fit: cover; min-height: 250px;">
+                </div>
+                <div class="col-md-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+                  <span class="badge bg-primary text-light align-self-start mb-3 py-2 px-3 text-uppercase" style="background-color: var(--primary-color) !important;">High Performance</span>
+                  <h3 class="display-font text-uppercase mb-3" style="font-size:1.8rem">Advanced Performance Cohort</h3>
+                  <p class="text-secondary mb-4">
+                    High-intensity coaching built for high school & college competitive cricket players aiming for state-level selections.
+                  </p>
+                  <ul class="list-unstyled mb-4 text-secondary" style="font-size:0.9rem">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Custom tactical match simulations</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Strength conditioning and speed metrics audits</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Video posture analysis overlays</li>
+                  </ul>
+                  <a href="program-details.html?program=advanced" class="btn btn-premium btn-premium-primary text-center align-self-start">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Elite -->
+          <div class="program-tab-content" id="program-elite">
+            <div class="card bg-secondary border-color shadow-lg overflow-hidden">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <img src="../assets/img/program-elite.png" alt="Elite Club League Training" class="img-fluid w-100 h-100" style="object-fit: cover; min-height: 250px;">
+                </div>
+                <div class="col-md-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+                  <span class="badge bg-primary text-light align-self-start mb-3 py-2 px-3 text-uppercase" style="background-color: var(--primary-color) !important;">Professional Level</span>
+                  <h3 class="display-font text-uppercase mb-3" style="font-size:1.8rem">Elite Pro-League Cohort</h3>
+                  <p class="text-secondary mb-4">
+                    Specialized training modules for club players, Ranji candidates, and tournament cricketers seeking pro contracts.
+                  </p>
+                  <ul class="list-unstyled mb-4 text-secondary" style="font-size:0.9rem">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Customized match-play telemetry reports</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> 1-on-1 sessions with BCCI Level 3 Coaches</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Mental stamina & pressure management drills</li>
+                  </ul>
+                  <a href="program-details.html?program=elite" class="btn btn-premium btn-premium-primary text-center align-self-start">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: INTERACTIVE TOUR & FAQ ACCORDION -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">FAQ Help</span>
+        <h2 class="section-title">Got Questions? We Have Answers.</h2>
+        <p class="section-desc mx-auto">Explore details regarding registration timelines, dashboard functionalities, batch timings, and coaching accreditations.</p>
+      </div>
+
+      <div class="accordion-premium reveal">
+        <!-- FAQ item 1 -->
+        <div class="accordion-item-premium active">
+          <button class="accordion-header-premium">
+            How do I register for a free trial class?
+            <i class="bi bi-chevron-down accordion-icon"></i>
+          </button>
+          <div class="accordion-body-premium">
+            Simply head to our <a href="contact.html" class="text-accent fw-bold">Contact Page</a> or matches board to register. Fill out your age, player type, and select a preferred slot. One of our head coaches will call you to confirm your entry trial.
+          </div>
+        </div>
+
+        <!-- FAQ item 2 -->
+        <div class="accordion-item-premium">
+          <button class="accordion-header-premium">
+            What is included inside the student dashboard portal?
+            <i class="bi bi-chevron-down accordion-icon"></i>
+          </button>
+          <div class="accordion-body-premium">
+            Every enrolled student gets a secure student ID profile. The dashboard tracks class attendance rates, weekly batch calendars, dynamic strength charts, coach reports, and upcoming selection schedules in real-time.
+          </div>
+        </div>
+
+        <!-- FAQ item 3 -->
+        <div class="accordion-item-premium">
+          <button class="accordion-header-premium">
+            What credentials do the academy coaches hold?
+            <i class="bi bi-chevron-down accordion-icon"></i>
+          </button>
+          <div class="accordion-body-premium">
+            All our instructors are fully certified. Head coach Rahul Sharma is BCCI Level 3 certified, and fast-bowling instructor Arjun Kumar holds an ECB Level 2 coaching credential.
+          </div>
+        </div>
+
+        <!-- FAQ item 4 -->
+        <div class="accordion-item-premium">
+          <button class="accordion-header-premium">
+            Are there league placements and tournament match options?
+            <i class="bi bi-chevron-down accordion-icon"></i>
+          </button>
+          <div class="accordion-body-premium">
+            Yes, our academy organizes regular practice matches against regional teams and schedules official district-level trial sessions (details are posted on our Matches page).
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo">
+            <i class="bi bi-trophy-fill text-accent"></i> ELITE
+          </div>
+          <p class="footer-desc">
+            A premium sports training academy built to identify talents, refine batting and bowling physics, improve cardiovascular fitness, and foster professional game-play.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Academy</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="academy.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Book a Trial</a></li>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="matches.html">Matches & Selections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="coming-soon.html">FAQ Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="footer-desc mb-3" style="font-size:0.8rem">Subscribe to receive selections trials details, tournament logs, and training tips.</p>
+          <form class="needs-validation-premium" novalidate>
+            <div class="d-flex gap-2">
+              <input type="email" class="form-control-premium flex-grow-1" placeholder="Your Email" required style="font-size:0.8rem">
+              <button type="submit" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase px-3">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-between d-md-flex justify-content-between align-items-center">
+        <p class="mb-0">© 2026 Elite Cricket Academy. All Rights Reserved.</p>
+        <p class="mb-0 mt-2 mt-md-0"><a href="coming-soon.html" class="text-muted">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top"><i class="bi bi-arrow-up-short" style="font-size:1.5rem"></i></button>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  
+  <!-- Local Interactive Controls Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Program tab selection logic
+      const tabButtons = document.querySelectorAll('.tab-filter-btn');
+      const tabContents = document.querySelectorAll('.program-tab-content');
+      
+      tabButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          // Remove active classes
+          tabButtons.forEach(b => b.classList.remove('active'));
+          tabContents.forEach(c => c.classList.remove('active'));
+          
+          // Set current button active
+          btn.classList.add('active');
+          
+          // Show corresponding content
+          const targetId = btn.getAttribute('data-target');
+          const targetContent = document.getElementById(targetId);
+          if (targetContent) {
+            targetContent.classList.add('active');
+          }
+        });
+      });
+      
+      // 2. Custom Accordion control logic
+      const accordionHeaders = document.querySelectorAll('.accordion-header-premium');
+      
+      accordionHeaders.forEach(header => {
+        header.addEventListener('click', () => {
+          const currentItem = header.parentElement;
+          const isActive = currentItem.classList.contains('active');
+          
+          // Collapse all accordion items
+          document.querySelectorAll('.accordion-item-premium').forEach(item => {
+            item.classList.remove('active');
+            const body = item.querySelector('.accordion-body-premium');
+            if (body) body.style.maxHeight = '0px';
+          });
+          
+          // If the clicked item was not active, expand it
+          if (!isActive) {
+            currentItem.classList.add('active');
+            const body = currentItem.querySelector('.accordion-body-premium');
+            if (body) {
+              body.style.maxHeight = body.scrollHeight + 'px';
+            }
+          }
+        });
+      });
+      
+      // Initialize active accordion heights
+      const activeAccordionBody = document.querySelector('.accordion-item-premium.active .accordion-body-premium');
+      if (activeAccordionBody) {
+        activeAccordionBody.style.maxHeight = activeAccordionBody.scrollHeight + 'px';
+      }
+    });
+  </script>
+</body>
+</html>

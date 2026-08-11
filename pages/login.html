@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+  
+  <style>
+    .login-container {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: var(--bg-primary);
+      position: relative;
+      overflow: hidden;
+      padding: 2rem 1rem;
+    }
+    .login-bg {
+      position: absolute;
+      top:0; left:0; width:100%; height:100%;
+      
+      background-size: cover;
+      background-position: center;
+      opacity: 0.1;
+      z-index: 0;
+    }
+    .login-card {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      width: 100%;
+      max-width: 460px;
+      position: relative;
+      z-index: 1;
+      box-shadow: var(--shadow-lg);
+    }
+    .logo-link {
+      text-decoration: none;
+      display: inline-block;
+      transition: opacity 0.2s ease;
+      color: var(--text-primary);
+    }
+    .logo-link .footer-logo {
+      color: inherit;
+    }
+    .logo-link:hover {
+      opacity: 0.8;
+      color: var(--text-primary);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-bg"></div>
+    
+    <!-- Top-Right Actions -->
+    <div class="position-absolute top-0 end-0 p-3 d-flex gap-2" style="z-index: 10;">
+      <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+        <i class="bi bi-moon-stars-fill"></i>
+      </a>
+      <a href="#" id="lang-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+        RTL
+      </a>
+    </div>
+    
+    <div class="card login-card p-4 p-md-5 reveal reveal-active">
+      <!-- Logo -->
+      <div class="text-center mb-5">
+        <a href="index.html" class="logo-link">
+          <div class="footer-logo justify-content-center mb-1">
+            <i class="bi bi-trophy-fill text-accent"></i> ELITE
+          </div>
+          <span class="text-muted text-uppercase" style="font-family:var(--font-heading); font-size:0.75rem; letter-spacing:0.05em">Student & Coach Portal</span>
+        </a>
+      </div>
+
+      <!-- Alert box -->
+      <div class="alert alert-danger d-none" id="login-error-alert" role="alert" style="font-size:0.85rem">
+        Invalid credentials. Use any email and password to log in.
+      </div>
+
+      <!-- Form -->
+      <form id="academy-login-form" class="needs-validation" novalidate>
+        <div class="form-group-premium">
+          <label class="form-label-premium">Email or Student ID</label>
+          <input type="text" class="form-control-premium w-100" id="login-username" placeholder="student@academy.com" required>
+        </div>
+
+        <div class="form-group-premium">
+          <label class="form-label-premium">Password</label>
+          <input type="password" class="form-control-premium w-100" id="login-password" placeholder="••••••••" required>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div class="form-check mb-0">
+            <input class="form-check-input" type="checkbox" id="login-remember">
+            <label class="form-check-label text-muted" for="login-remember" style="font-size:0.8rem">
+              Remember this session
+            </label>
+          </div>
+          <a href="coming-soon.html" class="text-accent" style="font-size:0.75rem; text-decoration:none;">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-premium btn-premium-primary w-100 text-uppercase mb-3">Sign In</button>
+      </form>
+      <div class="text-center border-top border-color pt-4 mt-2">
+        <p class="text-muted mb-0" style="font-size:0.8rem">Don't have an online profile? <a href="register.html" class="text-accent">Register here</a></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const loginForm = document.getElementById('academy-login-form');
+      if (!loginForm) return;
+
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        const usernameInput = document.getElementById('login-username');
+        const passwordInput = document.getElementById('login-password');
+        const alertBox = document.getElementById('login-error-alert');
+
+        if (!usernameInput.value.trim() || !passwordInput.value.trim()) {
+          usernameInput.classList.add('is-invalid');
+          passwordInput.classList.add('is-invalid');
+          return;
+        }
+
+        // Simulating login: accept any credentials, save active session in localStorage
+        const submitBtn = loginForm.querySelector('[type="submit"]');
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Validating...';
+
+        setTimeout(() => {
+          localStorage.setItem('studentSession', 'active');
+          window.location.href = 'dashboard.html';
+        }, 1200);
+      });
+    });
+  </script>
+</body>
+</html>

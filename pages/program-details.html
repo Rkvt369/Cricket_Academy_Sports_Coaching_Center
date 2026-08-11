@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl navbar-premium fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="burger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Home <i class="bi bi-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-premium" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-item" href="index.html">Classic Home</a></li>
+              <li><a class="dropdown-item" href="home2.html">Interactive Home</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Academy</a></li>
+          <li class="nav-item"><a class="nav-link active" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="coaches.html">Coaches</a></li>
+          <li class="nav-item"><a class="nav-link" href="academy.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="matches.html">Matches</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            <i class="bi bi-moon-stars-fill"></i>
+          </a>
+          <a href="#" id="lang-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+            RTL
+          </a>
+          <a href="login.html" class="btn btn-premium-outline btn-premium-sm text-uppercase">Login</a>
+          <a href="dashboard.html" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header-premium">
+    <div class="page-header-bg"></div>
+    <div class="container page-header-content">
+      <h1 class="page-header-title" id="page-title">Program Details</h1>
+      <ul class="breadcrumb-premium">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="programs.html">Programs</a></li>
+        <li id="breadcrumb-current">Details</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Program Details Content -->
+  <section class="section">
+    <div class="container">
+      <div class="row g-5">
+        <!-- Main Info -->
+        <div class="col-lg-8 reveal">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <span class="badge bg-success-subtle text-success border border-success-subtle py-2 px-3 fw-bold" id="detail-age-tag" style="font-size: 0.9rem">Age Group</span>
+            <span class="text-muted" id="detail-sessions-lbl"><i class="bi bi-calendar3"></i> 3 Sessions/Week</span>
+          </div>
+
+          <h2 class="text-uppercase mb-4" id="detail-title">Program Pathway</h2>
+          <p class="lead text-secondary mb-4" id="detail-desc-lead">Structured coaching designed to develop specific performance outcomes.</p>
+          <div class="text-secondary mb-5" id="detail-desc-body">
+            Description body paragraphs will be loaded here.
+          </div>
+
+          <!-- Technical Focus Grid -->
+          <h3 class="text-uppercase mb-4">Core Training Focus Areas</h3>
+          <div class="row g-4 mb-5" id="detail-focus-grid">
+            <!-- Dynamic elements load here -->
+          </div>
+
+          <!-- Schedule table -->
+          <h3 class="text-uppercase mb-4">Batch Timetable</h3>
+          <div class="table-responsive border border-color rounded mb-5">
+            <table class="table table-striped align-middle mb-0">
+              <thead class="table-dark">
+                <tr>
+                  <th scope="col" class="py-3 px-4">Day</th>
+                  <th scope="col" class="py-3">Session Time</th>
+                  <th scope="col" class="py-3">Focus Area</th>
+                  <th scope="col" class="py-3">Ground Location</th>
+                </tr>
+              </thead>
+              <tbody id="detail-schedule-table">
+                <!-- Dynamic rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Sidebar Actions & Coach Widget -->
+        <div class="col-lg-4 reveal">
+          <!-- Pricing & Registration -->
+          <div class="card p-4 border-color bg-secondary text-light mb-4 shadow-sm">
+            <span class="text-accent text-uppercase fw-bold mb-2" style="font-size:0.75rem; letter-spacing:0.05em">Registration fee</span>
+            <h3 class="mb-4 display-font" id="detail-price-lbl">$150 <span style="font-size:1rem; font-weight:normal; text-transform:none">/ Month</span></h3>
+            
+            <ul class="list-unstyled mb-4 text-muted" style="font-size:0.85rem">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Custom training uniforms</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Free mobile student dashboard</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Monthly video analysis reviews</li>
+              <li><i class="bi bi-check-circle-fill text-accent me-2"></i> Tournament selection registration</li>
+            </ul>
+
+            <a href="contact.html" class="btn btn-premium btn-premium-accent w-100 text-center text-uppercase mb-3">Book Free Trial</a>
+            <a href="contact.html" class="btn btn-premium btn-premium-white btn-premium-outline w-100 text-center text-uppercase">Send Admission Enquiry</a>
+          </div>
+
+          <!-- Program Head Coach -->
+          <div class="card p-4 border-color shadow-sm">
+            <h4 class="h5 text-uppercase mb-4">Pathway Head Coach</h4>
+            <div class="d-flex align-items-center gap-3 mb-3">
+              
+              <div>
+                <h5 class="mb-1 text-uppercase" id="detail-coach-name" style="font-size:1.05rem">Coach Name</h5>
+                <span class="text-muted" id="detail-coach-role" style="font-size:0.8rem">Coaching Specialization</span>
+              </div>
+            </div>
+            <p class="text-secondary mb-0" id="detail-coach-bio" style="font-size:0.85rem">Coach professional credentials and background summary details.</p>
+            
+            <a href="coaches.html" class="btn btn-premium btn-premium-outline btn-premium-sm w-100 text-center text-uppercase mt-4">View Profile</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo">
+            <i class="bi bi-trophy-fill text-accent"></i> ELITE
+          </div>
+          <p class="footer-desc">
+            A premium sports training academy built to identify talents, refine batting and bowling physics, improve cardiovascular fitness, and foster professional game-play.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Academy</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="academy.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Book a Trial</a></li>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="matches.html">Matches & Selections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="coming-soon.html">FAQ Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="footer-desc mb-3" style="font-size:0.8rem">Subscribe to receive selections trials details, tournament logs, and training tips.</p>
+          <form class="needs-validation-premium" novalidate>
+            <div class="d-flex gap-2">
+              <input type="email" class="form-control-premium flex-grow-1" placeholder="Your Email" required style="font-size:0.8rem">
+              <button type="submit" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase px-3">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-between d-md-flex justify-content-between align-items-center">
+        <p class="mb-0">© 2026 Elite Cricket Academy. All Rights Reserved.</p>
+        <p class="mb-0 mt-2 mt-md-0"><a href="coming-soon.html" class="text-muted">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top"><i class="bi bi-arrow-up-short" style="font-size:1.5rem"></i></button>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  
+  <script>
+    // Program Details Dynamic Injection Engine
+    const PROGRAMS_DETAILS_DB = {
+      junior: {
+        title: "Junior Cricket Program",
+        age: "Ages 6–10 Years",
+        price: "$120",
+        descLead: "Fostering athletic movement, basic rules, and safety parameters through cricket.",
+        descBody: "<p>The Junior Cricket pathway focuses primarily on physical literacy. We believe that before learning complex bat strokes, young players must build spatial intelligence, speed reflexes, and healthy running dynamics. All sessions are carried out with light, soft tennis or wind balls to guarantee absolute player safety.</p><p>Classes include fun fielding obstacles, simple batting swing targets, and basic bowling release drills. Children build valuable traits like coordination, punctuality, and positive peer encouragement.</p>",
+        focus: [
+          { title: "Physical Coordination", desc: "Climbing, jumping agility cones, and basic catch-throws." },
+          { title: "Batting Swing Stance", desc: "Learning basic batting grip holding, shoulder alignments, and swing paths." },
+          { title: "Bowling Rotations", desc: "Understanding the straight-arm bowling wheel movement to prevent early strain." }
+        ],
+        schedule: [
+          { day: "Tuesday", time: "04:30 PM — 06:00 PM", activity: "Coordination Obstacles", ground: "Junior Practice Nets" },
+          { day: "Thursday", time: "04:30 PM — 06:00 PM", activity: "Soft-Ball Batting Reps", ground: "Junior Practice Nets" },
+          { day: "Saturday", time: "08:00 AM — 09:30 AM", activity: "Mini Practice Scenarios", ground: "Nets Area 02" }
+        ],
+        coach: {
+          name: "Vikram Patel",
+          role: "Strength & Conditioning Coach",
+          bio: "Certified Youth Development coach. Focuses on speed dynamics, balance drills, and cardiorespiratory agility for kids.",
+          avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=150&auto=format&fit=crop"
+        }
+      },
+      youth: {
+        title: "Youth Development Pathway",
+        age: "Ages 11–15 Years",
+        price: "$150",
+        descLead: "Refining core batting mechanics, speed bowling paces, and competitive match scenario patterns.",
+        descBody: "<p>Designed for young cricketers transitioning into leather-ball matches, the Youth Development pathway introduces technical audits and tactical field setups. We analyze bat-face contact angles, bowling seam releases, and cardiorespiratory endurance.</p><p>Under BCCI and ECB certified coaches, players are introduced to structured net sessions, speed bowlers pace drills, and spin defense techniques. We also introduce video reviews to record mechanical progress.</p>",
+        focus: [
+          { title: "Batting Strokeplay", desc: "Refining front-foot drives, pull shots, and crease defensive posture." },
+          { title: "Fast/Spin Bowling", desc: "Isolating wrist snaps, bowling release points, and spinner flight angles." },
+          { title: "Match Awareness", desc: "Learning run-chase timing, backup boundary supports, and field placements." }
+        ],
+        schedule: [
+          { day: "Monday", time: "05:00 PM — 06:30 PM", activity: "Batting Net Session", ground: "Nets Area 02" },
+          { day: "Wednesday", time: "05:00 PM — 06:30 PM", activity: "Bowling Seam Release", ground: "Main Pitch Nets" },
+          { day: "Friday", time: "05:00 PM — 06:30 PM", activity: "Fielding & Agility", ground: "Fitness Ground" }
+        ],
+        coach: {
+          name: "Rahul Sharma",
+          role: "Head Coach & Batting Expert",
+          bio: "Former First-Class Batsman with 12+ years of premium sports training experience. BCCI Level 3 Certified.",
+          avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop"
+        }
+      },
+      advanced: {
+        title: "Advanced Performance Cohort",
+        age: "Ages 16–21 Years",
+        price: "$180",
+        descLead: "Elite video-assisted technical auditing, speed training, and national-level selection camp preparation.",
+        descBody: "<p>This program is designed for junior league players aiming for state-level selections and club contracts. We emphasize detailed video performance audits (analyzing body weights and elbow heights at ball release), specialized bowling speed grids, and mental coaching.</p><p>We provide intensive strength and endurance regimens, customized dietary plans, and simulated tournament pitches to help athletes perform under pressure.</p>",
+        focus: [
+          { title: "Video Auditing", desc: "Frame-by-frame analysis of batting strokes and bowling releases." },
+          { title: "Specialist Bowling", desc: "Targeting pace spikes, seam alignment, and yorker line accuracy." },
+          { title: "Mental Conditioning", desc: "Breathing techniques, sports psychological drills, and crease pressure handling." }
+        ],
+        schedule: [
+          { day: "Monday", time: "06:30 PM — 08:30 PM", activity: "Stance Auditing & Nets", ground: "Elite Indoor Nets" },
+          { day: "Thursday", time: "06:30 PM — 08:30 PM", activity: "Bowling Speed Grid", ground: "Elite Indoor Nets" },
+          { day: "Saturday", time: "02:00 PM — 05:00 PM", activity: "Scenario Simulations", ground: "Academy Main Pitch" }
+        ],
+        coach: {
+          name: "Rahul Sharma",
+          role: "Head Coach & Batting Expert",
+          bio: "Former First-Class Batsman with 12+ years of premium sports training experience. BCCI Level 3 Certified.",
+          avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop"
+        }
+      },
+      elite: {
+        title: "Elite Player Cohort",
+        age: "Advanced Players Only",
+        price: "$200",
+        descLead: "High-performance training, national-level match setups, and sports technology reviews.",
+        descBody: "<p>Our highest performance cohort is restricted to active district, state, and premier division club league cricketers. We focus on pitch-condition analysis, specialized bowling machines (Merlyn spin simulators), and game-plan customization.</p><p>Sessions include long center-pitch nets, customized fielding simulations, and tournament preparation camps under seasoned international-standard coaches.</p>",
+        focus: [
+          { title: "Match Simulations", desc: "Playing scenario chases against elite bowlers in specialized cricket grounds." },
+          { title: "Tactical Biomechanics", desc: "Refining release speeds, sprint bursts, and high-impact fielding slides." },
+          { title: "League Prep", desc: "Mentoring for professional club selections and first-class trials." }
+        ],
+        schedule: [
+          { day: "Tuesday", time: "06:30 PM — 08:30 PM", activity: "Center Pitch Nets Session", ground: "Academy Main Pitch" },
+          { day: "Friday", time: "06:30 PM — 08:30 PM", activity: "Seam Speed Specialization", ground: "Elite Indoor Nets" },
+          { day: "Sunday", time: "07:00 AM — 11:00 AM", activity: "Tournament Practice Match", ground: "Academy Main Pitch" }
+        ],
+        coach: {
+          name: "Arjun Kumar",
+          role: "Fast Bowling Specialist",
+          bio: "10 years of coaching specialized seam & pace dynamics. ECB Level 2 Coaching credential.",
+          avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=150&auto=format&fit=crop"
+        }
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Parse query param
+      const urlParams = new URLSearchParams(window.location.search);
+      const programKey = urlParams.get('program') || 'youth'; // default
+      const p = PROGRAMS_DETAILS_DB[programKey] || PROGRAMS_DETAILS_DB.youth;
+
+      // Inject Text
+      document.getElementById('page-title').innerText = p.title;
+      document.getElementById('breadcrumb-current').innerText = p.title;
+      document.getElementById('detail-title').innerText = p.title;
+      document.getElementById('detail-age-tag').innerText = p.age;
+      document.getElementById('detail-price-lbl').innerHTML = `${p.price} <span style="font-size:1rem; font-weight:normal; text-transform:none">/ Month</span>`;
+      document.getElementById('detail-desc-lead').innerText = p.descLead;
+      document.getElementById('detail-desc-body').innerHTML = p.descBody;
+
+      // Inject Focus Areas Grid
+      const focusGrid = document.getElementById('detail-focus-grid');
+      focusGrid.innerHTML = '';
+      p.focus.forEach(f => {
+        const col = document.createElement('div');
+        col.className = 'col-md-4';
+        col.innerHTML = `
+          <div class="card p-3 border-color h-100 bg-secondary-subtle">
+            <h4 class="h6 text-uppercase fw-bold text-accent mb-2">${f.title}</h4>
+            <p class="text-secondary mb-0" style="font-size:0.8rem">${f.desc}</p>
+          </div>`;
+        focusGrid.appendChild(col);
+      });
+
+      // Inject Schedule
+      const scheduleTable = document.getElementById('detail-schedule-table');
+      scheduleTable.innerHTML = '';
+      p.schedule.forEach(s => {
+        const row = document.createElement('tr');
+        row.innerHTML = `
+          <td class="py-3 px-4 fw-bold text-primary">${s.day}</td>
+          <td class="py-3">${s.time}</td>
+          <td class="py-3">${s.activity}</td>
+          <td class="py-3 text-muted"><i class="bi bi-geo-alt-fill text-accent"></i> ${s.ground}</td>
+        `;
+        scheduleTable.appendChild(row);
+      });
+
+      // Inject Coach
+      document.getElementById('detail-coach-name').innerText = p.coach.name;
+      document.getElementById('detail-coach-role').innerText = p.coach.role;
+      document.getElementById('detail-coach-bio').innerText = p.coach.bio;
+      document.getElementById('detail-coach-avatar').src = p.coach.avatar;
+      document.getElementById('detail-coach-avatar').alt = p.coach.name;
+    });
+  </script>
+</body>
+</html>

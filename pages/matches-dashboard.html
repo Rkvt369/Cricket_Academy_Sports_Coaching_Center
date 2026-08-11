@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Mobile Menu Trigger -->
+  <button class="dashboard-toggle-btn" id="sidebar-toggle" title="Toggle Sidebar">
+    <i class="bi bi-grid-fill"></i>
+  </button>
+
+  <!-- Top Glassmorphism Dashboard Navbar -->
+  <nav class="navbar navbar-premium fixed-top py-2">
+    <div class="container-fluid px-md-4">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+          <i class="bi bi-moon-stars-fill"></i>
+        </a>
+        
+        <div class="d-none d-sm-flex align-items-center gap-2">
+          
+          <div class="text-start">
+            <h6 class="student-name-lbl mb-0 fw-bold text-uppercase" style="font-size:0.75rem">Loading...</h6>
+            <span class="student-role-lbl text-muted" style="font-size:0.65rem">Loading...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-wrapper">
+    <!-- Dashboard Sidebar Navigation -->
+    <aside class="dashboard-sidebar">
+      <div class="p-4 border-bottom border-color text-center">
+        
+        <h5 class="student-name-lbl text-uppercase mb-1" style="font-size:1.1rem">Arjun Kumar</h5>
+        <span class="student-id-lbl text-muted d-block mb-2" style="font-size:0.75rem">STU-102</span>
+        <span class="badge bg-success-subtle text-success border border-success-subtle py-1 px-3 student-batch-lbl" style="font-size:0.7rem">U-15 Batch</span>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li class="sidebar-item"><a href="dashboard.html"><i class="bi bi-speedometer2"></i> Overview</a></li>
+        <li class="sidebar-item"><a href="schedule.html"><i class="bi bi-calendar3"></i> My Schedule</a></li>
+        <li class="sidebar-item"><a href="attendance.html"><i class="bi bi-calendar-check"></i> Attendance</a></li>
+        <li class="sidebar-item"><a href="progress.html"><i class="bi bi-graph-up"></i> Progress Details</a></li>
+        <li class="sidebar-item"><a href="feedback.html"><i class="bi bi-chat-right-text"></i> Coach Feedback</a></li>
+        <li class="sidebar-item active"><a href="matches-dashboard.html"><i class="bi bi-trophy"></i> Matches</a></li>
+        <li class="sidebar-item"><a href="profile.html"><i class="bi bi-person-circle"></i> Student Profile</a></li>
+        <li class="sidebar-item"><a href="settings.html"><i class="bi bi-gear"></i> Settings</a></li>
+        <li class="sidebar-item border-top border-color mt-3"><a href="#" class="logout-btn text-danger"><i class="bi bi-box-arrow-left text-danger"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="dashboard-content-area">
+      <!-- Title Header -->
+      <div class="row align-items-center g-3 mb-5 border-bottom border-color pb-4">
+        <div class="col-md-8">
+          <h1 class="h2 text-uppercase mb-1">Matches & Selections Dashboard</h1>
+          <p class="text-secondary mb-0">Check upcoming registered trials, match dates, team lineups, and result histories.</p>
+        </div>
+      </div>
+
+      <!-- Events lists (Appended dynamically via dashboard.js) -->
+      <div class="row g-4" id="matches-dashboard-list">
+        <!-- Skeleton loader cards -->
+        <div class="col-lg-6">
+          <div class="card border-color skeleton skeleton-card p-4"></div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-color skeleton skeleton-card p-4"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/dashboard.js"></script>
+</body>
+</html>

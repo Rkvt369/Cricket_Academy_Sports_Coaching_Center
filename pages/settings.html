@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Mobile Menu Trigger -->
+  <button class="dashboard-toggle-btn" id="sidebar-toggle" title="Toggle Sidebar">
+    <i class="bi bi-grid-fill"></i>
+  </button>
+
+  <!-- Top Glassmorphism Dashboard Navbar -->
+  <nav class="navbar navbar-premium fixed-top py-2">
+    <div class="container-fluid px-md-4">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2">
+          <i class="bi bi-moon-stars-fill"></i>
+        </a>
+        
+        <div class="d-none d-sm-flex align-items-center gap-2">
+          
+          <div class="text-start">
+            <h6 class="student-name-lbl mb-0 fw-bold text-uppercase" style="font-size:0.75rem">Loading...</h6>
+            <span class="student-role-lbl text-muted" style="font-size:0.65rem">Loading...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-wrapper">
+    <!-- Dashboard Sidebar Navigation -->
+    <aside class="dashboard-sidebar">
+      <div class="p-4 border-bottom border-color text-center">
+        
+        <h5 class="student-name-lbl text-uppercase mb-1" style="font-size:1.1rem">Arjun Kumar</h5>
+        <span class="student-id-lbl text-muted d-block mb-2" style="font-size:0.75rem">STU-102</span>
+        <span class="badge bg-success-subtle text-success border border-success-subtle py-1 px-3 student-batch-lbl" style="font-size:0.7rem">U-15 Batch</span>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li class="sidebar-item"><a href="dashboard.html"><i class="bi bi-speedometer2"></i> Overview</a></li>
+        <li class="sidebar-item"><a href="schedule.html"><i class="bi bi-calendar3"></i> My Schedule</a></li>
+        <li class="sidebar-item"><a href="attendance.html"><i class="bi bi-calendar-check"></i> Attendance</a></li>
+        <li class="sidebar-item"><a href="progress.html"><i class="bi bi-graph-up"></i> Progress Details</a></li>
+        <li class="sidebar-item"><a href="feedback.html"><i class="bi bi-chat-right-text"></i> Coach Feedback</a></li>
+        <li class="sidebar-item"><a href="matches-dashboard.html"><i class="bi bi-trophy"></i> Matches</a></li>
+        <li class="sidebar-item"><a href="profile.html"><i class="bi bi-person-circle"></i> Student Profile</a></li>
+        <li class="sidebar-item active"><a href="settings.html"><i class="bi bi-gear"></i> Settings</a></li>
+        <li class="sidebar-item border-top border-color mt-3"><a href="#" class="logout-btn text-danger"><i class="bi bi-box-arrow-left text-danger"></i> Logout</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="dashboard-content-area">
+      <!-- Title Header -->
+      <div class="row align-items-center g-3 mb-5 border-bottom border-color pb-4">
+        <div class="col-md-8">
+          <h1 class="h2 text-uppercase mb-1">Account Configurations</h1>
+          <p class="text-secondary mb-0">Modify contact points, change playing preferences, and customize interface choices.</p>
+        </div>
+      </div>
+
+      <!-- Success Alert Banner -->
+      <div class="alert alert-success d-none mb-4" id="settings-alert" role="alert">
+        <i class="bi bi-check-circle-fill me-2"></i> Settings successfully updated and saved in mock memory.
+      </div>
+
+      <div class="row g-4">
+        <!-- Settings Form Col -->
+        <div class="col-lg-8">
+          <div class="card border-color shadow-sm">
+            <div class="card-header bg-secondary border-color text-light p-3">
+              <h3 class="h6 mb-0 text-uppercase fw-bold"><i class="bi bi-gear-fill text-accent me-2"></i> Edit Student Parameters</h3>
+            </div>
+            <div class="card-body p-4">
+              <form id="profile-settings-form">
+                <h4 class="h6 text-uppercase fw-bold mb-3 text-primary">Contact Points</h4>
+                <div class="row">
+                  <div class="col-md-6 form-group-premium">
+                    <label class="form-label-premium" for="input-email">Email Address</label>
+                    <input type="email" class="form-control-premium w-100" id="input-email" required>
+                  </div>
+                  <div class="col-md-6 form-group-premium">
+                    <label class="form-label-premium" for="input-phone">Phone Number</label>
+                    <input type="tel" class="form-control-premium w-100" id="input-phone" required>
+                  </div>
+                </div>
+
+                <div class="form-group-premium mb-4">
+                  <label class="form-label-premium" for="input-address">Residential Address</label>
+                  <input type="text" class="form-control-premium w-100" id="input-address" required>
+                </div>
+
+                <hr class="border-color my-4">
+
+                <h4 class="h6 text-uppercase fw-bold mb-3 text-primary">Playing & Tactical Preferences</h4>
+                <div class="row">
+                  <div class="col-md-4 form-group-premium">
+                    <label class="form-label-premium" for="input-playing-role">Playing Role</label>
+                    <select class="form-control-premium w-100" id="input-playing-role">
+                      <option value="All-Rounder">All-Rounder</option>
+                      <option value="Batsman">Batsman</option>
+                      <option value="Bowler">Bowler</option>
+                      <option value="Wicketkeeper">Wicketkeeper</option>
+                    </select>
+                  </div>
+                  <div class="col-md-4 form-group-premium">
+                    <label class="form-label-premium" for="input-batting-style">Batting Stance</label>
+                    <select class="form-control-premium w-100" id="input-batting-style">
+                      <option value="Right-hand Bat">Right-hand Bat</option>
+                      <option value="Left-hand Bat">Left-hand Bat</option>
+                    </select>
+                  </div>
+                  <div class="col-md-4 form-group-premium">
+                    <label class="form-label-premium" for="input-bowling-style">Bowling Release Style</label>
+                    <select class="form-control-premium w-100" id="input-bowling-style">
+                      <option value="Right-arm Fast Medium">Right-arm Fast Medium</option>
+                      <option value="Right-arm Off Spin">Right-arm Off Spin</option>
+                      <option value="Right-arm Leg Spin">Right-arm Leg Spin</option>
+                      <option value="Left-arm Fast Medium">Left-arm Fast Medium</option>
+                      <option value="Left-arm Orthodox Spin">Left-arm Orthodox Spin</option>
+                      <option value="None">None</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="text-end mt-4">
+                  <button type="submit" class="btn btn-premium btn-premium-primary text-uppercase">Save Settings</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Security and Mode Options sidebar col -->
+        <div class="col-lg-4">
+          <div class="card border-color shadow-sm mb-4">
+            <div class="card-header bg-secondary border-color text-light p-3">
+              <h3 class="h6 mb-0 text-uppercase fw-bold"><i class="bi bi-shield-lock-fill text-accent me-2"></i> Update Password</h3>
+            </div>
+            <div class="card-body p-4">
+              <form class="needs-validation-premium" novalidate>
+                <div class="form-group-premium">
+                  <label class="form-label-premium">Current Password</label>
+                  <input type="password" class="form-control-premium w-100" placeholder="••••••••" required>
+                </div>
+                <div class="form-group-premium">
+                  <label class="form-label-premium">New Password</label>
+                  <input type="password" class="form-control-premium w-100" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn btn-premium btn-premium-primary btn-premium-sm w-100 text-uppercase mt-2">Change Password</button>
+              </form>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/dashboard.js"></script>
+</body>
+</html>

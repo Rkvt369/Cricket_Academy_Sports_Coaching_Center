@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Elevate your cricket game with premium, performance-driven coaching for juniors, youth, and elite cricketers. Modern facility with video analysis & professional nets.">
+  <meta name="keywords" content="cricket coaching, elite cricket academy, sports coaching center, batting nets, speed bowling, cricket training">
+  <meta property="og:title" content="Elite Cricket Academy & Sports Coaching Center">
+  <meta property="og:description" content="Next-generation professional sports coaching for future champions. Book a trial class today.">
+  <meta property="og:type" content="website">
+  
+  <!-- CSS CDNs & Custom CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/dark-mode.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-xl navbar-premium fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-trophy-fill text-accent"></i> ELITE
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <div class="burger-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="homeDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Home <i class="bi bi-chevron-down ms-1" style="font-size: 0.75rem;"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-premium" aria-labelledby="homeDropdown">
+              <li><a class="dropdown-item" href="index.html">Classic Home</a></li>
+              <li><a class="dropdown-item" href="home2.html">Interactive Home</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Academy</a></li>
+          <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+          <li class="nav-item"><a class="nav-link" href="coaches.html">Coaches</a></li>
+          <li class="nav-item"><a class="nav-link" href="academy.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="matches.html">Matches</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+          <!-- Theme Switcher -->
+          <a href="#" id="theme-toggle" class="btn btn-premium-outline btn-premium-sm px-2" title="Toggle Dark/Light Mode">
+            <i class="bi bi-moon-stars-fill"></i>
+          </a>
+          <!-- RTL Switcher -->
+          <a href="#" id="lang-toggle" class="btn btn-premium-outline btn-premium-sm px-2" title="Switch Language">
+            RTL
+          </a>
+          <a href="login.html" class="btn btn-premium-outline btn-premium-sm text-uppercase">Login</a>
+          <a href="dashboard.html" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase">Dashboard</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <img src="../assets/img/hero-bg.png" class="hero-img-bg" alt="Cricket Stadium Training Ground">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center justify-content-center">
+        <div class="col-lg-8 text-center">
+          <span class="hero-tagline">Elite Training Center</span>
+          <h1 class="hero-title">
+            Build your game.<span>Elevate your future.</span>
+          </h1>
+          <p class="hero-desc">
+            Professional cricket coaching designed to develop elite skills, tactical discipline, mental stamina, and match-ready performance.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="contact.html" class="btn btn-premium btn-premium-accent">Book a Free Trial</a>
+            <a href="programs.html" class="btn btn-premium btn-premium-white">Explore Programs</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <i class="bi bi-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- Achievement Strip -->
+  <section class="achievement-strip">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 col-6 mb-4 mb-md-0">
+          <div class="achievement-item">
+            <div class="achievement-number counter-val" data-target="500" data-suffix="+">0</div>
+            <div class="achievement-label">Students Trained</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6 mb-4 mb-md-0">
+          <div class="achievement-item">
+            <div class="achievement-number counter-val" data-target="15" data-suffix="+">0</div>
+            <div class="achievement-label">Expert Coaches</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="achievement-item">
+            <div class="achievement-number counter-val" data-target="50" data-suffix="+">0</div>
+            <div class="achievement-label">Tournament Wins</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="achievement-item">
+            <div class="achievement-number counter-val" data-target="10" data-suffix="+">0</div>
+            <div class="achievement-label">Years of Excellence</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Train with Purpose</span>
+        <h2 class="section-title">Structured Development Programs</h2>
+        <p class="section-desc mx-auto">Engineered pathways to guide players from grassroots basics up to professional match-readiness.</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Junior Cricket -->
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="program-card">
+            <div class="program-img-wrapper">
+              <img src="../assets/img/program-junior.png" alt="Junior Cricket" class="program-img">
+              <span class="program-age-tag">Age: 6–10 Yrs</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Junior Cricket</h3>
+              <p class="program-desc">Introduction to cricket fundamentals, hand-eye coordination, basics of batting & bowling, and basic match rules.</p>
+              <ul class="program-details-list">
+                <li><i class="bi bi-check-circle-fill"></i> Athletic Coordination</li>
+                <li><i class="bi bi-check-circle-fill"></i> Batting/Bowling Basics</li>
+                <li><i class="bi bi-check-circle-fill"></i> Fun Fielding Drills</li>
+              </ul>
+              <a href="program-details.html?program=junior" class="btn btn-premium btn-premium-outline btn-premium-sm mt-auto w-100 text-center">View Program</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Youth Development -->
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="program-card">
+            <div class="program-img-wrapper">
+              <img src="../assets/img/program-youth.png" alt="Youth Development" class="program-img">
+              <span class="program-age-tag">Age: 11–15 Yrs</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Youth Development</h3>
+              <p class="program-desc">Technical refinement, tactical field awareness, basic strength conditioning, and competitive matches.</p>
+              <ul class="program-details-list">
+                <li><i class="bi bi-check-circle-fill"></i> Technical Audits</li>
+                <li><i class="bi bi-check-circle-fill"></i> Net Practice Matches</li>
+                <li><i class="bi bi-check-circle-fill"></i> Fitness Regimen</li>
+              </ul>
+              <a href="program-details.html?program=youth" class="btn btn-premium btn-premium-outline btn-premium-sm mt-auto w-100 text-center">View Program</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Advanced Performance -->
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="program-card">
+            <div class="program-img-wrapper">
+              <img src="../assets/img/program-advanced.png" alt="Advanced Performance" class="program-img">
+              <span class="program-age-tag">Age: 16–21 Yrs</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Advanced Performance</h3>
+              <p class="program-desc">Advanced skill analysis, customized strength conditioning, mental pressure handling, and match strategies.</p>
+              <ul class="program-details-list">
+                <li><i class="bi bi-check-circle-fill"></i> Video Performance Analysis</li>
+                <li><i class="bi bi-check-circle-fill"></i> Speed & Power Audits</li>
+                <li><i class="bi bi-check-circle-fill"></i> Tournament Placement</li>
+              </ul>
+              <a href="program-details.html?program=advanced" class="btn btn-premium btn-premium-outline btn-premium-sm mt-auto w-100 text-center">View Program</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Elite Cricket -->
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="program-card">
+            <div class="program-img-wrapper">
+              <img src="../assets/img/program-elite.png" alt="Elite Cricket" class="program-img">
+              <span class="program-age-tag">Advanced Players</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Elite Cricket</h3>
+              <p class="program-desc">High-performance training, customized match simulations, and specialized tactics for elite leagues.</p>
+              <ul class="program-details-list">
+                <li><i class="bi bi-check-circle-fill"></i> Pro Match Simulations</li>
+                <li><i class="bi bi-check-circle-fill"></i> Mental Conditioning</li>
+                <li><i class="bi bi-check-circle-fill"></i> Ranji/Club Registrations</li>
+              </ul>
+              <a href="program-details.html?program=elite" class="btn btn-premium btn-premium-outline btn-premium-sm mt-auto w-100 text-center">View Program</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Training Methodology Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Development Philosophy</span>
+        <h2 class="section-title">A Complete Coaching System</h2>
+        <p class="section-desc mx-auto">We combine modern athletic sports science with traditional cricket discipline to build complete athletes.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="methodology-step">
+            <span class="methodology-number">01</span>
+            <h3 class="methodology-title">Assess</h3>
+            <p class="methodology-desc">Initial physical screening and technical video audits to benchmark player baseline levels.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="methodology-step">
+            <span class="methodology-number">02</span>
+            <h3 class="methodology-title">Train</h3>
+            <p class="methodology-desc">Focused skills repetitions in premium nets alongside targeted strength & agility workouts.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="methodology-step">
+            <span class="methodology-number">03</span>
+            <h3 class="methodology-title">Compete</h3>
+            <p class="methodology-desc">Testing skills under pressure in realistic match setups, club leagues, and tournaments.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 reveal">
+          <div class="methodology-step">
+            <span class="methodology-number">04</span>
+            <h3 class="methodology-title">Evolve</h3>
+            <p class="methodology-desc">Ongoing coach review cycles, progress monitoring, and dynamic training plan upgrades.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coaches Showcase -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper d-flex flex-column flex-md-row justify-content-md-between align-items-center align-items-md-end text-center text-md-start reveal">
+        <div class="mb-4 mb-md-0">
+          <span class="section-subtitle">Expert Instruction</span>
+          <h2 class="section-title">Meet Our Professional Coaches</h2>
+          <p class="section-desc mb-0">Learn from elite, certified cricket experts dedicated to molding future sports leaders.</p>
+        </div>
+        <a href="coaches.html" class="btn btn-premium btn-premium-primary mb-3">Meet All Coaches</a>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Coach 1 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="coach-card">
+            <img src="../assets/img/coach-rahul.png" alt="Rahul Sharma" class="coach-img">
+            <div class="coach-overlay">
+              <h3 class="coach-name">Rahul Sharma</h3>
+              <span class="coach-role">Head Coach & Batting Specialist</span>
+              <p class="coach-meta">Former First-Class Cricketer with 12+ years of premium academy experience. BCCI Level 3 Certified.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coach 2 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="coach-card">
+            <img src="../assets/img/coach-arjun.png" alt="Arjun Kumar" class="coach-img">
+            <div class="coach-overlay">
+              <h3 class="coach-name">Arjun Kumar</h3>
+              <span class="coach-role">Fast Bowling Specialist</span>
+              <p class="coach-meta">10 years of coaching specialized seam & pace dynamics. ECB Level 2 Coaching credential.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coach 3 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="coach-card">
+            <img src="../assets/img/coach-vikram.png" alt="Vikram Patel" class="coach-img">
+            <div class="coach-overlay">
+              <h3 class="coach-name">Vikram Patel</h3>
+              <span class="coach-role">Strength & Conditioning Coach</span>
+              <p class="coach-meta">Certified Sports Performance Specialist. Focuses on speed development and injury prevention.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Gallery -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Premium Facilities</span>
+        <h2 class="section-title">Explore Elite Practice Grounds</h2>
+        <p class="section-desc mx-auto">We provide stadium-quality infrastructure and sports technology to help athletes thrive.</p>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <!-- Nets -->
+        <div class="gallery-item gallery-wide">
+          <img src="../assets/img/gallery-nets.png" alt="Professional Nets" class="gallery-img">
+          <div class="gallery-hover-overlay">
+            <h4 class="gallery-title">Professional Nets</h4>
+            <span class="gallery-category">8 Indoor & Outdoor Turf Tracks</span>
+          </div>
+        </div>
+
+        <!-- Turf Wickets -->
+        <div class="gallery-item">
+          <img src="../assets/img/gallery-turf.png" alt="Turf Wickets" class="gallery-img">
+          <div class="gallery-hover-overlay">
+            <h4 class="gallery-title">Turf Wickets</h4>
+            <span class="gallery-category">BCCI Spec Turf Grounds</span>
+          </div>
+        </div>
+
+        <!-- Bowling machine -->
+        <div class="gallery-item gallery-tall">
+          <img src="../assets/img/program-youth.png" alt="Bowling Machines" class="gallery-img">
+          <div class="gallery-hover-overlay">
+            <h4 class="gallery-title">Bowling Machines</h4>
+            <span class="gallery-category">Programmable Merlyn Machines</span>
+          </div>
+        </div>
+
+        <!-- Fitness center -->
+        <div class="gallery-item">
+          <img src="../assets/img/coach-vikram.png" alt="Performance Gym" class="gallery-img">
+          <div class="gallery-hover-overlay">
+            <h4 class="gallery-title">Performance Gym</h4>
+            <span class="gallery-category">Strength & Speed Equipment</span>
+          </div>
+        </div>
+
+        <!-- Analysis room -->
+        <div class="gallery-item gallery-wide">
+          <img src="../assets/img/program-advanced.png" alt="Video Analysis Room" class="gallery-img">
+          <div class="gallery-hover-overlay">
+            <h4 class="gallery-title">Video Analysis Room</h4>
+            <span class="gallery-category">PitchVision & Speed Cam Systems</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performance Preview Strip -->
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal text-center text-lg-start">
+          <span class="section-subtitle">Real-Time Progression</span>
+          <h2 class="section-title">Track Performance Like Professionals</h2>
+          <p class="text-secondary mb-4">
+            Every enrolled student gets access to our premium digital dashboard. Monitor your class attendance, view coach feedback sheets, track core physical skills progression, and review match schedules.
+          </p>
+          
+          <div class="row g-4 mb-4">
+            <div class="col-6">
+              <div class="performance-badge-card">
+                <div class="performance-icon-box"><i class="bi bi-calendar-check-fill"></i></div>
+                <div class="performance-metric">
+                  <span class="performance-metric-val">92%</span>
+                  <span class="performance-metric-lbl">Attendance</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="performance-badge-card">
+                <div class="performance-icon-box"><i class="bi bi-graph-up-arrow"></i></div>
+                <div class="performance-metric">
+                  <span class="performance-metric-val">87%</span>
+                  <span class="performance-metric-lbl">Progress</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+        
+        <div class="col-lg-6 reveal text-center">
+          <div class="card p-4 border-color bg-secondary text-light text-start shadow-lg">
+            <div class="d-flex justify-content-between align-items-center mb-4 border-bottom border-secondary pb-3">
+              <h3 class="mb-0 text-uppercase" style="font-size:1.15rem"><i class="bi bi-pie-chart text-accent"></i> Player Profile Preview</h3>
+              <span class="badge bg-success py-1 px-3">Active (U-15)</span>
+            </div>
+            
+            <div class="d-flex align-items-center gap-3 mb-4">
+              
+              <div>
+                <h4 class="mb-0 text-uppercase" style="font-size:1.1rem">Arjun Kumar</h4>
+                <span class="text-muted" style="font-size:0.8rem">Batting All-Rounder</span>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <div class="d-flex justify-content-between text-muted" style="font-size:0.8rem">
+                <span>Batting Consistency</span>
+                <span class="text-accent fw-bold">82%</span>
+              </div>
+              <div class="performance-progress-bar mt-1">
+                <div class="performance-progress-fill" style="width: 82%"></div>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <div class="d-flex justify-content-between text-muted" style="font-size:0.8rem">
+                <span>Fast Bowling Seam Release</span>
+                <span class="text-accent fw-bold">72%</span>
+              </div>
+              <div class="performance-progress-bar mt-1">
+                <div class="performance-progress-fill" style="width: 72%"></div>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <div class="d-flex justify-content-between text-muted" style="font-size:0.8rem">
+                <span>Fielding Reflexes</span>
+                <span class="text-accent fw-bold">90%</span>
+              </div>
+              <div class="performance-progress-bar mt-1">
+                <div class="performance-progress-fill" style="width: 90%"></div>
+              </div>
+            </div>
+            
+            <p class="text-muted italic border-top border-secondary pt-3" style="font-size:0.75rem">
+              "Good improvement in front-foot movement against fast bowlers. Keep working on shot selection." — Coach Rahul Sharma
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Upcoming Matches Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Upcoming Schedule</span>
+        <h2 class="section-title">Trials, Matches & Selection Camps</h2>
+        <p class="section-desc mx-auto">Testing training skills under pressure is essential. Register for our upcoming club selections and friendly matches.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Event 1 -->
+        <div class="col-lg-6 reveal">
+          <div class="event-card">
+            <div class="event-date-box">
+              <span class="event-date-day">24</span>
+              <span class="event-date-month">AUG</span>
+              <span class="event-date-badge">TRIAL</span>
+            </div>
+            <div class="event-body">
+              <div class="event-info">
+                <h3 class="event-title">U-15 District Selection Trials</h3>
+                <div class="event-meta">
+                  <span><i class="bi bi-clock-fill"></i> 09:00 AM</span>
+                  <span><i class="bi bi-geo-alt-fill"></i> Academy Main Ground</span>
+                </div>
+              </div>
+              <a href="contact.html" class="btn btn-premium btn-premium-accent btn-premium-sm">Register</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="col-lg-6 reveal">
+          <div class="event-card">
+            <div class="event-date-box">
+              <span class="event-date-day">15</span>
+              <span class="event-date-month">AUG</span>
+              <span class="event-date-badge">MATCH</span>
+            </div>
+            <div class="event-body">
+              <div class="event-info">
+                <h3 class="event-title">Practice Match vs St. Xavier's Academy</h3>
+                <div class="event-meta">
+                  <span><i class="bi bi-clock-fill"></i> 07:00 AM</span>
+                  <span><i class="bi bi-geo-alt-fill"></i> Net Pitch 02</span>
+                </div>
+              </div>
+              <a href="matches.html" class="btn btn-premium btn-premium-outline btn-premium-sm">Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Journey Timeline -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Your Path to Glory</span>
+        <h2 class="section-title">The Student Academy Journey</h2>
+        <p class="section-desc mx-auto">How our players grow from complete beginners into structured athletic tournament contenders.</p>
+      </div>
+
+      <div class="timeline-horizontal reveal">
+        <!-- Step 1 -->
+        <div class="timeline-step active">
+          <div class="timeline-dot"></div>
+          <h4 class="timeline-step-title">Join</h4>
+          <p class="timeline-step-desc">Book your trial, meet a coach, and enroll in your age-level batch program.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-step">
+          <div class="timeline-dot"></div>
+          <h4 class="timeline-step-title">Train</h4>
+          <p class="timeline-step-desc">Learn technical fundamentals under qualified BCCI & ECB coaches.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-step">
+          <div class="timeline-dot"></div>
+          <h4 class="timeline-step-title">Track</h4>
+          <p class="timeline-step-desc">Check your progression data, skill radar sheets, and feedback on the dashboard.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-step">
+          <div class="timeline-dot"></div>
+          <h4 class="timeline-step-title">Compete</h4>
+          <p class="timeline-step-desc">Enter internal leagues, school matches, and state selection trials.</p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-step">
+          <div class="timeline-dot"></div>
+          <h4 class="timeline-step-title">Grow</h4>
+          <p class="timeline-step-desc">Gradually upgrade to advanced high-performance cohorts and club contracts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title-wrapper text-center reveal">
+        <span class="section-subtitle">Success Stories</span>
+        <h2 class="section-title">Hear From Our Players & Parents</h2>
+        <p class="section-desc mx-auto">Real performance feedback from families who have experienced our structured coaching pathway.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Testimonial 1 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">
+              "Within six months of enrolling in the Youth Development Program, my son's bowling posture and speed improved dramatically. The video analysis sessions are a game-changer!"
+            </p>
+            <div class="testimonial-author-wrapper">
+              
+              <div class="testimonial-author-info">
+                <span class="testimonial-name">Sanjay Sharma</span>
+                <span class="testimonial-sub">Parent of Rohan (U-15 Program)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">
+              "The coaches treat every kid with individual care. The student dashboard makes it extremely easy to monitor physical fitness stats, class schedules, and specific batting drills."
+            </p>
+            <div class="testimonial-author-wrapper">
+              
+              <div class="testimonial-author-info">
+                <span class="testimonial-name">Meera Patel</span>
+                <span class="testimonial-sub">Parent of Kabir (Junior Program)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">
+              "Elite Cricket Academy helped me polish my stroke play and prepare for state trials. I got selected in the U-19 team thanks to Coach Rahul's mental and physical tactical support!"
+            </p>
+            <div class="testimonial-author-wrapper">
+              
+              <div class="testimonial-author-info">
+                <span class="testimonial-name">Aaditya Sen</span>
+                <span class="testimonial-sub">Advanced Performance Student (17 Yrs)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Section -->
+  <section class="cta-banner">
+    <div class="container cta-content text-center">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 reveal">
+          <h2 class="display-font text-uppercase mb-3" style="font-size: 3.5rem;">Your Next Level Starts Here.</h2>
+          <p class="lead mb-5" style="opacity: 0.9;">Take the first step toward becoming a smarter, stronger, and more confident cricketer with elite coaches.</p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="contact.html" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase">Book a Trial</a>
+            <a href="contact.html" class="btn btn-premium btn-premium-white btn-premium-sm text-uppercase">Talk to a Coach</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer-premium">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-logo">
+            <i class="bi bi-trophy-fill text-accent"></i> ELITE
+          </div>
+          <p class="footer-desc">
+            A premium sports training academy built to identify talents, refine batting and bowling physics, improve cardiovascular fitness, and foster professional game-play.
+          </p>
+          <div class="footer-social-links">
+            <a href="#" class="footer-social-btn"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Academy</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="academy.html">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Book a Trial</a></li>
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="matches.html">Matches & Selections</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="coming-soon.html">FAQ Help</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="footer-desc mb-3" style="font-size:0.8rem">Subscribe to receive selections trials details, tournament logs, and training tips.</p>
+          <form class="needs-validation-premium" novalidate>
+            <div class="d-flex gap-2">
+              <input type="email" class="form-control-premium flex-grow-1" placeholder="Your Email" required style="font-size:0.8rem">
+              <button type="submit" class="btn btn-premium btn-premium-accent btn-premium-sm text-uppercase px-3">Join</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center text-md-between d-md-flex justify-content-between align-items-center">
+        <p class="mb-0">© 2026 Elite Cricket Academy. All Rights Reserved.</p>
+        <p class="mb-0 mt-2 mt-md-0"><a href="coming-soon.html" class="text-muted">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top"><i class="bi bi-arrow-up-short" style="font-size:1.5rem"></i></button>
+
+  <!-- JS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
