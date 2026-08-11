@@ -36,16 +36,24 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Sidebar Toggle
 function initSidebarToggler() {
-  const toggleBtn = document.getElementById('sidebar-toggle');
+  const toggleBtns = document.querySelectorAll('#sidebar-toggle, .navbar-sidebar-toggle');
   const sidebar = document.querySelector('.dashboard-sidebar');
-  if (!toggleBtn || !sidebar) return;
+  if (!toggleBtns.length || !sidebar) return;
 
-  toggleBtn.addEventListener('click', () => {
-    sidebar.classList.toggle('active');
-    const icon = toggleBtn.querySelector('i');
-    if (icon) {
-      icon.className = sidebar.classList.contains('active') ? 'bi bi-x-lg' : 'bi bi-grid-fill';
-    }
+  toggleBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      sidebar.classList.toggle('active');
+      toggleBtns.forEach(b => {
+        const icon = b.querySelector('i');
+        if (icon) {
+          if (b.classList.contains('navbar-sidebar-toggle')) {
+            icon.className = sidebar.classList.contains('active') ? 'bi bi-x-lg fs-4' : 'bi bi-list fs-4';
+          } else {
+            icon.className = sidebar.classList.contains('active') ? 'bi bi-x-lg' : 'bi bi-grid-fill';
+          }
+        }
+      });
+    });
   });
 }
 
@@ -435,14 +443,14 @@ function fillField(id, val) {
 // Logout handler
 function initLogout() {
   const btns = document.querySelectorAll('.logout-btn');
+  const isPageSubdir = window.location.pathname.includes('/pages/');
   btns.forEach(btn => {
     btn.addEventListener('click', (e) => {
       e.preventDefault();
       // Remove mock session
       localStorage.removeItem('studentSession');
-      // Redirect to login page
-      const isPageSubdir = window.location.pathname.includes('/pages/');
-      window.location.href = isPageSubdir ? 'login.html' : 'pages/login.html';
+      // Redirect to home page 1 (index.html)
+      window.location.href = isPageSubdir ? 'index.html' : 'pages/index.html';
     });
   });
 }

@@ -16,12 +16,10 @@
     .register-container {
       min-height: 100vh;
       display: flex;
-      justify-content: center;
-      align-items: center;
+      flex-direction: column;
       background-color: var(--bg-primary);
       position: relative;
-      overflow: hidden;
-      padding: 2rem 1rem;
+      padding: 4.5rem 1rem 2rem 1rem;
     }
     .register-bg {
       position: absolute;
@@ -37,6 +35,7 @@
       border-radius: var(--radius-sm);
       width: 100%;
       max-width: 480px;
+      margin: auto;
       position: relative;
       z-index: 1;
       box-shadow: var(--shadow-lg);
@@ -107,17 +106,45 @@
           <input type="text" class="form-control-premium w-100" id="register-studentid" placeholder="ECA-2026-001">
         </div>
 
-        <div class="form-group-premium">
+        <div class="form-group-premium position-relative">
           <label class="form-label-premium">Password</label>
-          <input type="password" class="form-control-premium w-100" id="register-password" placeholder="••••••••" required>
+          <input type="password" class="form-control-premium w-100" id="register-password" placeholder="••••••••" required style="padding-right: 2.5rem;">
+          <button type="button" class="btn border-0 position-absolute end-0 bottom-0 text-muted px-3" style="padding-top: 0.6rem; padding-bottom: 0.6rem;" onclick="togglePasswordVisibility('register-password', this)">
+            <i class="bi bi-eye"></i>
+          </button>
         </div>
 
-        <div class="form-group-premium">
+        <div class="form-group-premium position-relative">
           <label class="form-label-premium">Confirm Password</label>
-          <input type="password" class="form-control-premium w-100" id="register-confirm-password" placeholder="••••••••" required>
+          <input type="password" class="form-control-premium w-100" id="register-confirm-password" placeholder="••••••••" required style="padding-right: 2.5rem;">
+          <button type="button" class="btn border-0 position-absolute end-0 bottom-0 text-muted px-3" style="padding-top: 0.6rem; padding-bottom: 0.6rem;" onclick="togglePasswordVisibility('register-confirm-password', this)">
+            <i class="bi bi-eye"></i>
+          </button>
         </div>
 
-        <button type="submit" class="btn btn-premium btn-premium-primary w-100 text-uppercase mb-3 mt-3">Register</button>
+        <div class="form-check mb-3 mt-2">
+          <input class="form-check-input" type="checkbox" id="register-terms" required>
+          <label class="form-check-label text-muted" for="register-terms" style="font-size:0.85rem">
+            I agree to the <a href="#" class="text-accent">Terms & Conditions</a> and <a href="#" class="text-accent">Privacy Policy</a>
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-premium btn-premium-primary w-100 text-uppercase mb-3">Register</button>
+
+        <div class="d-flex align-items-center mb-3">
+          <hr class="flex-grow-1 border-color m-0">
+          <span class="mx-3 text-muted" style="font-size:0.75rem">OR</span>
+          <hr class="flex-grow-1 border-color m-0">
+        </div>
+
+        <div class="d-flex gap-3 mb-3">
+          <button type="button" class="btn btn-premium btn-premium-outline w-100 d-flex justify-content-center align-items-center gap-2">
+            <i class="bi bi-google"></i> Google
+          </button>
+          <button type="button" class="btn btn-premium btn-premium-outline w-100 d-flex justify-content-center align-items-center gap-2">
+            <i class="bi bi-apple"></i> Apple
+          </button>
+        </div>
       </form>
       
       <div class="text-center border-top border-color pt-4 mt-2">
@@ -142,6 +169,7 @@
         const emailInput = document.getElementById('register-email');
         const passwordInput = document.getElementById('register-password');
         const confirmPasswordInput = document.getElementById('register-confirm-password');
+        const termsCheckbox = document.getElementById('register-terms');
         const errorAlert = document.getElementById('register-error-alert');
         const successAlert = document.getElementById('register-success-alert');
 
@@ -164,20 +192,42 @@
           return;
         }
 
+        if (!termsCheckbox.checked) {
+          errorAlert.innerText = 'You must agree to the Terms & Conditions and Privacy Policy.';
+          errorAlert.classList.remove('d-none');
+          termsCheckbox.classList.add('is-invalid');
+          return;
+        } else {
+          termsCheckbox.classList.remove('is-invalid');
+        }
+
         // Simulating registration: save to localStorage (or just mock success)
         const submitBtn = registerForm.querySelector('[type="submit"]');
         submitBtn.disabled = true;
         submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Creating Account...';
 
         setTimeout(() => {
-          // Mock success
           successAlert.classList.remove('d-none');
           setTimeout(() => {
             window.location.href = 'login.html';
-          }, 1500);
-        }, 1200);
+          }, 2000);
+        }, 1500);
       });
     });
+
+    function togglePasswordVisibility(inputId, btn) {
+      const input = document.getElementById(inputId);
+      const icon = btn.querySelector('i');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.classList.remove('bi-eye');
+        icon.classList.add('bi-eye-slash');
+      } else {
+        input.type = 'password';
+        icon.classList.remove('bi-eye-slash');
+        icon.classList.add('bi-eye');
+      }
+    }
   </script>
 </body>
 </html>

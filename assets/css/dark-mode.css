@@ -1,4 +1,5 @@
 [data-theme="dark"] {
+  color-scheme: dark;
   /* Dark Mode Color System */
   --bg-primary: #0f1311;       /* Deep Charcoal with green hint */
   --bg-secondary: #171d19;     /* Deep Charcoal Green */
@@ -150,3 +151,4 @@
 [data-theme="dark"] .dashboard-sidebar {
   border-inline-end: 1px solid var(--border-color);
 }
+
