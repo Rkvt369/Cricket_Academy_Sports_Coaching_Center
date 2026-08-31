@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Premium Metallic Gold Gradient -->
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE181" />
+      <stop offset="30%" stop-color="#D4AF37" />
+      <stop offset="50%" stop-color="#F9E8A2" />
+      <stop offset="70%" stop-color="#AA7C11" />
+      <stop offset="100%" stop-color="#D4AF37" />
+    </linearGradient>
+    
+    <!-- Accent Emerald Green Gradient -->
+    <linearGradient id="emeraldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    
+    <!-- Deep Forest Green Background Gradient -->
+    <linearGradient id="forestGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="100%" stop-color="#022C22" />
+    </linearGradient>
+    
+    <filter id="subtleShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#subtleShadow)">
+    <!-- Outer Shield Border -->
+    <path d="M 250,50 L 410,110 C 410,110 410,320 250,440 C 90,320 90,110 90,110 Z" 
+          fill="url(#forestGradient)" 
+          stroke="url(#goldGradient)" 
+          stroke-width="12" 
+          stroke-linejoin="round" />
+          
+    <!-- Inner Shield Accent Line -->
+    <path d="M 250,72 L 385,122 C 385,122 385,295 250,398 C 115,295 115,122 115,122 Z" 
+          fill="none" 
+          stroke="url(#emeraldGradient)" 
+          stroke-width="3" 
+          opacity="0.8" />
+          
+    <!-- Cricket Stumps (Wickets) -->
+    <!-- Middle Stump -->
+    <rect x="238" y="210" width="24" height="150" rx="12" fill="url(#goldGradient)" />
+    <!-- Left Stump -->
+    <rect x="188" y="230" width="24" height="130" rx="12" fill="url(#goldGradient)" />
+    <!-- Right Stump -->
+    <rect x="288" y="230" width="24" height="130" rx="12" fill="url(#goldGradient)" />
+    
+    <!-- Stumps Highlights -->
+    <rect x="246" y="218" width="8" height="134" rx="4" fill="#FFF" opacity="0.25" />
+    <rect x="196" y="238" width="8" height="114" rx="4" fill="#FFF" opacity="0.25" />
+    <rect x="296" y="238" width="8" height="114" rx="4" fill="#FFF" opacity="0.25" />
+    
+    <!-- Dynamic Cricket Ball Seam Swoosh wrapping around -->
+    <path d="M 140,240 Q 250,110 360,200 T 260,330" 
+          fill="none" 
+          stroke="url(#emeraldGradient)" 
+          stroke-width="14" 
+          stroke-linecap="round" />
+          
+    <!-- Second Swoosh representing the seam stitches -->
+    <path d="M 152,238 Q 250,122 348,202" 
+          fill="none" 
+          stroke="#FFFFFF" 
+          stroke-width="3" 
+          stroke-dasharray="8,6" 
+          stroke-linecap="round" 
+          opacity="0.75" />
+
+    <!-- A Floating Cricket Ball / Sphere -->
+    <circle cx="360" cy="180" r="22" fill="url(#goldGradient)" />
+    <!-- Sphere reflection/light -->
+    <circle cx="352" cy="172" r="6" fill="#FFF" opacity="0.6" />
+  </g>
+</svg>
